@@ -1,0 +1,24 @@
+*~
+plan/
+/target
+/dist
+/corpus/*
+!/corpus/docx/
+/corpus/docx/*
+!/corpus/docx/README.md
+/log
+.DS_Store
+/.claude/
+/target-*/
+/craft-fonts/
+/.nightly-tools
+/.nightly-input
+/craft-i18n
+__pycache__/
+
+# local test fonts (Microsoft, not redistributable)
+*.ttf
+*.TTF
+*.ttc
+*.TTC
+!crates/**/*.ttf

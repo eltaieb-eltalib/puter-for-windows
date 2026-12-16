@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>puter agent</title>
+<link rel="stylesheet" href="/chat.css">
+</head>
+<body>
+<header>
+  <button id="menubtn" type="button" title="القائمة" aria-label="القائمة" aria-controls="sessions" aria-expanded="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg></button>
+  <h1>puter agent</h1>
+  <div id="status">جاري الاتصال…</div>
+  <div id="modellabel"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9Z"/></svg>النموذج
+    <select id="providersel" dir="auto" aria-label="مزود النموذج" disabled></select>
+    <select id="modelsel" dir="auto" aria-label="النموذج" disabled></select>
+  </div>
+  <label id="modelabel"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21v-7"/><path d="M4 10V3"/><path d="M12 21v-9"/><path d="M12 8V3"/><path d="M20 21v-5"/><path d="M20 12V3"/><path d="M1 14h6"/><path d="M9 8h6"/><path d="M17 16h6"/></svg>الوضع
+    <select id="modesel" disabled title="هذه الواجهة للشات النصي فقط"><option>شات</option></select>
+  </label>
+  <button id="theme" type="button" title="السمة الفاتحة" aria-label="السمة الفاتحة"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></button>
+  <button id="follow" type="button" title="تمرير تلقائي لآخر ناتج" aria-pressed="true">متابعة ✓</button>
+</header>
+<main>
+  <aside id="sessions" aria-label="الجلسات">
+    <div id="project">
+      <div id="projectname">شات محلي</div>
+      <div id="projectbranch">نص فقط</div>
+      <select id="projectselect" aria-label="المشروع" disabled><option>لا يوجد ربط بمشروع</option></select>
+    </div>
+    <div id="sessionshead"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M3 6h.01"/><path d="M3 12h.01"/><path d="M3 18h.01"/></svg>الجلسات</span><button id="newsession" type="button" disabled title="جلسة جديدة"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>جديد</button></div>
+    <div id="sessionslist"></div>
+    <details id="archived"><summary>المؤرشفة</summary><div id="archivedlist"></div></details>
+    <div id="sidefoot"><button id="settingsbtn" type="button" title="الإعدادات"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>الإعدادات</button></div>
+  </aside>
+  <section id="chatcol">
+    <div id="log" role="log" aria-label="المحادثة"></div>
+    <p id="error" role="alert" hidden></p>
+    <form id="form">
+      <div id="attach-preview" aria-label="الصور المرفقة" hidden></div>
+      <input id="file" type="file" accept="image/png,image/jpeg,image/gif,image/webp" multiple hidden>
+      <textarea id="input" dir="auto" placeholder="اكتب طلبك هنا… أو الصق صورة (Ctrl+V)" aria-label="الرسالة" maxlength="8000" disabled></textarea>
+      <button id="attach" type="button" title="إرفاق صورة" aria-label="إرفاق صورة" disabled><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l8.57-8.57A4 4 0 1 1 18 8.84l-8.59 8.57a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg></button>
+      <button title="إرسال" aria-label="إرسال" id="send" type="submit" disabled><svg class="flip-rtl" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></button>
+      <button id="stop" type="button" title="إيقاف" aria-label="إيقاف" hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor" stroke="none"/></svg></button>
+    </form>
+  </section>
+</main>
+<div id="drawer-backdrop" hidden></div>
+<div id="settings-overlay" hidden>
+  <div id="settings-modal" role="dialog" aria-modal="true" aria-label="الإعدادات">
+    <div id="settings-head"><b>الإعدادات</b><button id="settings-close" type="button" title="إغلاق">إغلاق</button></div>
+    <div id="settings-body">
+      <section class="settings-section"><h3>النموذج</h3>
+        <label>النموذج الافتراضي للمحادثات الجديدة <select id="defaultmodel" dir="auto" disabled></select></label>
+        <p class="note">يُحفظ الاختيار لهذا المزوّد خلال جلسة المتصفح.</p>
+      </section>
+      <section class="settings-section"><h3>المظهر</h3>
+        <label>السمة <select id="themesel"><option value="dark">داكنة</option><option value="light">فاتحة</option></select></label>
+      </section>
+      <section class="settings-section"><h3>الجلسات</h3><p class="note">المحادثات مؤقتة في هذه الصفحة. لا تُحفظ بعد تحديثها أو إغلاقها.</p></section>
+      <section class="settings-section"><h3>الشات المحلي</h3><p class="note">النص فقط. لا تتوفر الأوامر أو الملفات أو التحكم في الأجهزة.</p></section>
+    </div>
+  </div>
+</div>
+<script type="module" src="/chat-client.js"></script>
+</body>
+</html>

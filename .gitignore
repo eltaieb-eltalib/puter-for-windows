@@ -1,0 +1,22 @@
+﻿# Dependencies
+node_modules/
+
+# Secrets (never commit)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+id_rsa*
+
+# Agent runtime state & tool outputs
+.puter-agent/
+*.log
+
+# Large embedded binaries (GitHub rejects files > 100 MB)
+vendor/wordcraft/bin/
+
+# OS / editor junk
+Thumbs.db
+desktop.ini
+.DS_Store

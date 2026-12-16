@@ -1,0 +1,23 @@
+[package]
+name = "craft-docx"
+description = "Vendored copy of craft-libs craft-docx at d73e274 (MIT OR Apache-2.0) with chart drawing changes for Word fidelity."
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+rust-version = "1.95"
+repository = "https://github.com/storytold/craft-libs"
+
+[dependencies]
+craft-drawingml = { git = "https://github.com/storytold/craft-libs", rev = "d73e274a01408ef433a291a667e6014937d72165", version = "=0.1.0" }
+craft-math = { git = "https://github.com/storytold/craft-libs", rev = "d73e274a01408ef433a291a667e6014937d72165", version = "=0.1.0" }
+craft-offcrypto = { git = "https://github.com/storytold/craft-libs", rev = "d73e274a01408ef433a291a667e6014937d72165", version = "=0.1.0" }
+craft-opc = { git = "https://github.com/storytold/craft-libs", rev = "d73e274a01408ef433a291a667e6014937d72165", version = "=0.1.0" }
+craft-wordmodel = { git = "https://github.com/storytold/craft-libs", rev = "d73e274a01408ef433a291a667e6014937d72165", version = "=0.1.0" }
+craft-xml = { git = "https://github.com/storytold/craft-libs", rev = "d73e274a01408ef433a291a667e6014937d72165", version = "=0.1.0" }
+base64 = "0.23"
+chrono = { version = "0.4.45", default-features = false, features = ["std"] }
+log = "0.4"
+quick-xml = { version = "0.41", default-features = false }
+thiserror = "2"
+unicode-bidi = "0.3"
+zeroize = "1"

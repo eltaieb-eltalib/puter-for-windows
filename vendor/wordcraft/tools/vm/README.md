@@ -1,0 +1,7 @@
+# Word 2010 VM (XP SP3) line dump: recipe
+Reference machine only. No Microsoft files or fonts are stored in this repo.
+1. Drive folder 1N7spiOZzzv65Nux9hAvUz87HpMagnROt holds 157 parts `xp-office-v5.qcow2.gz.partNNN` (+ hashes file 1x0IG374D1-14lh4uQV2EX37y7QgoGlZ_). List ids with `tools google-drive search "'FOLDER' in parents and name = '<part>'"`, download in 3 batches (xargs -P 14), then `cat parts | gunzip -c > /tmp/xp.qcow2` (6.7 GB).
+2. QEMU without root: `apt-get download qemu-system-x86 qemu-system-common qemu-system-data ipxe-qemu seabios qemu-utils libpmem1 libfdt1 librdmacm1 libibverbs1 libslirp0 liburing2 libaio1 libnl-3-200 libnl-route-3-200 libndctl6 libdaxctl1`, `dpkg -x` all into /tmp/q/root, copy seabios/qemu/ipxe files to /tmp/bios. No KVM: `-accel tcg` (slow, boot about 80 s).
+3. Floppy dir /tmp/share holds: simpo.ttf (Simplified Arabic v1.01, Drive id 14PKh8RIuz1ZKbjczwxVC_QhZ3uzLZQPg), r.docx (the research), i.vbs, d2.vbs (CRLF line ends).
+4. `bash run64.sh -accel tcg -nic user,model=rtl8139 -usb -device usb-tablet -fda fat:floppy:rw:/tmp/share -boot c`; drive keys with `python3 k.py meta_l-r W:2 'T:wscript A:\i.vbs' ret` (installs font, reboots), after reboot `... A:\d2.vbs` (dumps footnotes.tsv, words*.tsv, dump_log.txt to C:\, then shuts down).
+5. Read results: `qemu-img convert -O raw xp.qcow2 xp.raw`, `7z e -y -o/tmp/part -tmbr xp.raw`, `7z e -y -tntfs /tmp/part/0.ntfs words*.tsv footnotes.tsv dump_log.txt` (needs about 9 GB free; delete intermediates).

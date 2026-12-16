@@ -1,0 +1,7 @@
+[Theme]
+DisplayName=Nice Wallpaper
+
+[Control Panel\Desktop]
+Wallpaper=%WinDir%\Web\Wallpaper\Spotlight\img50.jpg
+TileWallpaper=0
+WallpaperStyle=10

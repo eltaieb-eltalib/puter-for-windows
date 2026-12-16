@@ -1,0 +1,31 @@
+{
+  "name": "puter-agent",
+  "version": "0.3.0",
+  "description": "Lightweight autonomous AI coding agent for the terminal, powered by Puter.js and Node.js",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "puter-agent": "index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "telegram": "node index.js --telegram",
+    "test": "node --test",
+    "eval": "node evals/run.js",
+    "bench": "node evals/token-bench.js"
+  },
+  "engines": {
+    "node": ">=20.3.0"
+  },
+  "license": "MIT",
+  "private": true,
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@heyputer/puter.js": "^2.5.4",
+    "mcp-remote": "^0.18.3",
+    "openai": "^7.45.0"
+  },
+  "optionalDependencies": {
+    "playwright-core": "^1.65.2"
+  }
+}

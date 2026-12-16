@@ -1,0 +1,7197 @@
+{
+  "metadata": {
+    "language": "Sudanese Arabic",
+    "dialect": "Sudanese Colloquial Arabic",
+    "target_language": "English",
+    "total_entries": 274,
+    "source": "Previous conversation history",
+    "version": "1.0",
+    "coverage_note": "Extracted from the user's own WhatsApp messages with Instinct, Nov 20 2026 to Dec 9 2026 (2905 messages; voice notes included as their transcripts). No earlier history is available, so the record may be incomplete.",
+    "extraction_note": "All entries are words and expressions the user actually wrote or said (extracted, not invented). Entries with confidence below 1.0 have a meaning inferred from context and are marked for review in notes.",
+    "merge_note": "Merged with a second user-supplied dictionary (pasted text, truncated at entry 156 of 270); only entries missing here were added."
+  },
+  "vocabulary": [
+    {
+      "id": 1,
+      "local_word": "شنو",
+      "normalized_form": "شنو",
+      "transliteration": "shinu",
+      "part_of_speech": "interrogative",
+      "english_equivalents": [
+        "what"
+      ],
+      "meaning_ar": "ماذا",
+      "contextual_meaning": "أداة الاستفهام الأساسية في اللهجة السودانية للسؤال عن شيء أو سبب",
+      "examples": [
+        {
+          "local": "اها حصل شنو",
+          "english": "So what happened?"
+        }
+      ],
+      "variants": [
+        "اشنو",
+        "شنُو",
+        "وشنو",
+        "بشنو",
+        "لشنو"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 2,
+      "local_word": "ايه",
+      "normalized_form": "ايه",
+      "transliteration": "eh",
+      "part_of_speech": "interrogative",
+      "english_equivalents": [
+        "what"
+      ],
+      "meaning_ar": "ماذا",
+      "contextual_meaning": "للسؤال عن شيء؛ أقل استخداماً من شنو",
+      "examples": [
+        {
+          "local": "اها حصل ايه",
+          "english": "So what happened?"
+        }
+      ],
+      "variants": [
+        "إيه",
+        "اية"
+      ],
+      "register": "informal",
+      "confidence": 0.95,
+      "notes": ""
+    },
+    {
+      "id": 3,
+      "local_word": "ليه",
+      "normalized_form": "ليه",
+      "transliteration": "leh",
+      "part_of_speech": "interrogative",
+      "english_equivalents": [
+        "why"
+      ],
+      "meaning_ar": "لماذا",
+      "contextual_meaning": "للسؤال عن السبب",
+      "examples": [
+        {
+          "local": "اقول ليه شنو",
+          "english": "Say why, what?"
+        }
+      ],
+      "variants": [
+        "لييه",
+        "وليه",
+        "لشنو"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "لشنو تؤدي المعنى نفسه حرفياً: لأي شيء"
+    },
+    {
+      "id": 4,
+      "local_word": "وين",
+      "normalized_form": "وين",
+      "transliteration": "wen",
+      "part_of_speech": "interrogative",
+      "english_equivalents": [
+        "where"
+      ],
+      "meaning_ar": "أين",
+      "contextual_meaning": "للسؤال عن المكان أو عن مدى تقدم مهمة",
+      "examples": [
+        {
+          "local": "وين البحث ؟",
+          "english": "Where is the research?"
+        }
+      ],
+      "variants": [
+        "فين"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 5,
+      "local_word": "كيف",
+      "normalized_form": "كيف",
+      "transliteration": "kef",
+      "part_of_speech": "interrogative",
+      "english_equivalents": [
+        "how"
+      ],
+      "meaning_ar": "كيف",
+      "contextual_meaning": "للسؤال عن الحال أو الطريقة",
+      "examples": [
+        {
+          "local": "احلها كيف دي",
+          "english": "How do I solve this?"
+        }
+      ],
+      "variants": [
+        "كيفن"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 6,
+      "local_word": "منو",
+      "normalized_form": "منو",
+      "transliteration": "minu",
+      "part_of_speech": "interrogative",
+      "english_equivalents": [
+        "who",
+        "which one"
+      ],
+      "meaning_ar": "من / أيّ",
+      "contextual_meaning": "للسؤال عن شخص؛ وتأتي أيضاً بمعنى أيّ واحد",
+      "examples": [
+        {
+          "local": "منو هم اليقولو عني",
+          "english": "Who are they that talk about me?"
+        }
+      ],
+      "variants": [
+        "المين",
+        "مين"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 7,
+      "local_word": "كم",
+      "normalized_form": "كم",
+      "transliteration": "kam",
+      "part_of_speech": "interrogative",
+      "english_equivalents": [
+        "how much",
+        "how many"
+      ],
+      "meaning_ar": "كم",
+      "contextual_meaning": "للسؤال عن العدد أو السعر، وغالباً بكم للسعر",
+      "examples": [
+        {
+          "local": "بقلع في كم",
+          "english": "How much does it come out to?"
+        }
+      ],
+      "variants": [
+        "بكم"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 8,
+      "local_word": "بياتو",
+      "normalized_form": "بياتو",
+      "transliteration": "biyatu",
+      "part_of_speech": "interrogative",
+      "english_equivalents": [
+        "which one (masc.)"
+      ],
+      "meaning_ar": "بأيّه / أيّ واحد",
+      "contextual_meaning": "للسؤال عن اختيار محدد من بين مجموعة",
+      "examples": [
+        {
+          "local": "دخلت بياتو ايميل",
+          "english": "Which email did you log in with?"
+        }
+      ],
+      "variants": [
+        "ياتو",
+        "بياتها (fem.)"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 9,
+      "local_word": "لمن",
+      "normalized_form": "لمن",
+      "transliteration": "laman",
+      "part_of_speech": "interrogative",
+      "english_equivalents": [
+        "when",
+        "until when"
+      ],
+      "meaning_ar": "متى / إلى متى",
+      "contextual_meaning": "للسؤال عن الوقت؛ وأيضاً 'عندما' بمعنى الظرف",
+      "examples": [
+        {
+          "local": "لمن اصحاء عايز النظام جميل جدا",
+          "english": "When exactly — I want the system really nice"
+        }
+      ],
+      "variants": [
+        "لمّن"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "يستخدمها بمعنيين: متى؟ وعندما"
+    },
+    {
+      "id": 10,
+      "local_word": "ده",
+      "normalized_form": "ده",
+      "transliteration": "da / de",
+      "part_of_speech": "demonstrative",
+      "english_equivalents": [
+        "this (masc.)"
+      ],
+      "meaning_ar": "هذا",
+      "contextual_meaning": "للإشارة إلى مفرد مذكر قريب",
+      "examples": [
+        {
+          "local": "جرب ده ١٩",
+          "english": "Try this, 19"
+        }
+      ],
+      "variants": [
+        "دا",
+        "ذة (typo)",
+        "وده"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 11,
+      "local_word": "دي",
+      "normalized_form": "دي",
+      "transliteration": "di",
+      "part_of_speech": "demonstrative",
+      "english_equivalents": [
+        "this (fem.)",
+        "these"
+      ],
+      "meaning_ar": "هذه",
+      "contextual_meaning": "للإشارة إلى مفردة مؤنثة قريبة، وتُستخدم أحياناً للجمع",
+      "examples": [
+        {
+          "local": "شركة زي دي",
+          "english": "A company like this"
+        }
+      ],
+      "variants": [
+        "ودي"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 12,
+      "local_word": "ديل",
+      "normalized_form": "ديل",
+      "transliteration": "del",
+      "part_of_speech": "demonstrative",
+      "english_equivalents": [
+        "these",
+        "those (plural)"
+      ],
+      "meaning_ar": "هؤلاء",
+      "contextual_meaning": "للإشارة إلى جمع قريب",
+      "examples": [
+        {
+          "local": "شكلهم ناس جوجول ديل",
+          "english": "They look like Google people, these guys"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 13,
+      "local_word": "دول",
+      "normalized_form": "دول",
+      "transliteration": "dol",
+      "part_of_speech": "demonstrative",
+      "english_equivalents": [
+        "those (plural)"
+      ],
+      "meaning_ar": "أولئك",
+      "contextual_meaning": "للإشارة إلى جمع بعيد",
+      "examples": [
+        {
+          "local": "اضف لي عليهم من دول الولايات المتحدة. الهند. بريطانيا. كندا. ألمانيا.",
+          "english": "Add to them from these countries: the US, India, Britain, Canada, Germany."
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 14,
+      "local_word": "داك",
+      "normalized_form": "داك",
+      "transliteration": "dak",
+      "part_of_speech": "demonstrative",
+      "english_equivalents": [
+        "that (masc.)"
+      ],
+      "meaning_ar": "ذلك",
+      "contextual_meaning": "للإشارة إلى مفرد مذكر بعيد",
+      "examples": [
+        {
+          "local": "اشوف التسجيلات واشوف الكتاب اللي انا كتبته لك ده وبعد داك نشوف الحاصل شنو",
+          "english": "I'll look at the recordings and the book I wrote for you, and after that we'll see what came of it"
+        }
+      ],
+      "variants": [
+        "ذاك",
+        "ذالك (typo)"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 15,
+      "local_word": "إنت",
+      "normalized_form": "إنت",
+      "transliteration": "inta",
+      "part_of_speech": "pronoun",
+      "english_equivalents": [
+        "you (masc. sing.)"
+      ],
+      "meaning_ar": "أنتَ",
+      "contextual_meaning": "ضمير المخاطب المفرد المذكر",
+      "examples": [
+        {
+          "local": "لا انت سجل",
+          "english": "No, you register"
+        }
+      ],
+      "variants": [
+        "انت",
+        "إنتي (fem.)",
+        "انتم (pl.)"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 16,
+      "local_word": "احنا",
+      "normalized_form": "احنا",
+      "transliteration": "ihna",
+      "part_of_speech": "pronoun",
+      "english_equivalents": [
+        "we"
+      ],
+      "meaning_ar": "نحن",
+      "contextual_meaning": "ضمير المتكلم الجمع",
+      "examples": [
+        {
+          "local": "طيب بالنسبه للخاصيه دي احنا لقدام هنضيف فيها اللعب مثلا بين نفرين عبر الانترنت ولا عن طريق الواي فاي كده شوف الكلام ده كيف انت؟",
+          "english": "Ok, regarding this feature, later on we'll add online play between two players over the internet or wifi — how does that sound to you?"
+        }
+      ],
+      "variants": [
+        "أحنا",
+        "نحن"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 17,
+      "local_word": "مش",
+      "normalized_form": "مش",
+      "transliteration": "mish",
+      "part_of_speech": "particle",
+      "english_equivalents": [
+        "not"
+      ],
+      "meaning_ar": "ليس / لا",
+      "contextual_meaning": "أداة نفي للجملة الاسمية أو الفعل المضارع",
+      "examples": [
+        {
+          "local": "انت مش كستخدم pat",
+          "english": "You're not using PAT"
+        }
+      ],
+      "variants": [
+        "م"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "م = اختصار شائع للنفي: 'م عندي'"
+    },
+    {
+      "id": 18,
+      "local_word": "ما",
+      "normalized_form": "ما",
+      "transliteration": "ma",
+      "part_of_speech": "particle",
+      "english_equivalents": [
+        "not (past negation)"
+      ],
+      "meaning_ar": "لا / لم",
+      "contextual_meaning": "أداة نفي للفعل الماضي: 'ما شفت'",
+      "examples": [
+        {
+          "local": "ما عندي فيزا الان",
+          "english": "I don't have a Visa right now"
+        }
+      ],
+      "variants": [
+        "م"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 19,
+      "local_word": "مافي",
+      "normalized_form": "مافي",
+      "transliteration": "mafi",
+      "part_of_speech": "particle",
+      "english_equivalents": [
+        "there is no",
+        "no"
+      ],
+      "meaning_ar": "لا يوجد",
+      "contextual_meaning": "لنفي الوجود: 'مافي مشكلة'",
+      "examples": [
+        {
+          "local": "مافي فرق كله",
+          "english": "No difference, it's all the same"
+        }
+      ],
+      "variants": [
+        "مفيش",
+        "ماف"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 20,
+      "local_word": "بلا",
+      "normalized_form": "بلا",
+      "transliteration": "bala",
+      "part_of_speech": "particle",
+      "english_equivalents": [
+        "without",
+        "no need for"
+      ],
+      "meaning_ar": "بدون",
+      "contextual_meaning": "لنفي الحاجة أو المصاحبة: 'بلا كلام'",
+      "examples": [
+        {
+          "local": "بوت بلا بروكسي ما بينشر أبداً",
+          "english": "A bot without a proxy never posts"
+        }
+      ],
+      "variants": [
+        "بلاش؟"
+      ],
+      "register": "informal",
+      "confidence": 0.95,
+      "notes": ""
+    },
+    {
+      "id": 21,
+      "local_word": "ابدا",
+      "normalized_form": "ابدا",
+      "transliteration": "abadan",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "never",
+        "not at all"
+      ],
+      "meaning_ar": "إطلاقاً",
+      "contextual_meaning": "لتأكيد النفي: 'ما عندي ابدا'",
+      "examples": [
+        {
+          "local": "ابدا من درس ١ خطط",
+          "english": "Not at all — plan from lesson 1"
+        }
+      ],
+      "variants": [
+        "أبداً",
+        "وابدا"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 22,
+      "local_word": "غير",
+      "normalized_form": "غير",
+      "transliteration": "gher",
+      "part_of_speech": "particle",
+      "english_equivalents": [
+        "except",
+        "other than"
+      ],
+      "meaning_ar": "ما عدا",
+      "contextual_meaning": "للاستثناء",
+      "examples": [
+        {
+          "local": "لا ن تغير خلاص",
+          "english": "No, don't change it, that's it"
+        }
+      ],
+      "variants": [
+        "غيرو"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 23,
+      "local_word": "ولا",
+      "normalized_form": "ولا",
+      "transliteration": "wala",
+      "part_of_speech": "conjunction",
+      "english_equivalents": [
+        "or",
+        "nor",
+        "not even"
+      ],
+      "meaning_ar": "أو / ولا",
+      "contextual_meaning": "للعطف بمعنى أو، أو للنفي المطلق 'ولا حاجة'",
+      "examples": [
+        {
+          "local": "ولا حاسي ببطء",
+          "english": "I'm not even feeling any slowness"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "معنيان: عطف (أو) ونفي (ولا شيء)"
+    },
+    {
+      "id": 24,
+      "local_word": "لو",
+      "normalized_form": "لو",
+      "transliteration": "law",
+      "part_of_speech": "conjunction",
+      "english_equivalents": [
+        "if"
+      ],
+      "meaning_ar": "إذا",
+      "contextual_meaning": "أداة شرط",
+      "examples": [
+        {
+          "local": "SPSS حتى لو نسخة قديمة",
+          "english": "SPSS, even an old version"
+        }
+      ],
+      "variants": [
+        "لوقا"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 25,
+      "local_word": "عشان",
+      "normalized_form": "عشان",
+      "transliteration": "ashan",
+      "part_of_speech": "conjunction",
+      "english_equivalents": [
+        "because",
+        "in order to"
+      ],
+      "meaning_ar": "لأجل / لكي",
+      "contextual_meaning": "للتعليل أو الغرض: 'عشان افهمك'",
+      "examples": [
+        {
+          "local": "عشان بطلبو منك",
+          "english": "Because I'll request it from you"
+        }
+      ],
+      "variants": [
+        "عشان كده"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 26,
+      "local_word": "لانو",
+      "normalized_form": "لانو",
+      "transliteration": "lanu",
+      "part_of_speech": "conjunction",
+      "english_equivalents": [
+        "because"
+      ],
+      "meaning_ar": "لأنه / لأنّ",
+      "contextual_meaning": "للتعليل؛ لانو + ضمير",
+      "examples": [
+        {
+          "local": "اي حله لانه مزعج",
+          "english": "Yes, solve it because it's annoying"
+        }
+      ],
+      "variants": [
+        "لانه",
+        "لان",
+        "لأنو"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 27,
+      "local_word": "بس",
+      "normalized_form": "بس",
+      "transliteration": "bas",
+      "part_of_speech": "particle",
+      "english_equivalents": [
+        "only",
+        "but",
+        "enough"
+      ],
+      "meaning_ar": "فقط / لكن",
+      "contextual_meaning": "للحصر 'بس كده' أو الاستدراك 'بس...'",
+      "examples": [
+        {
+          "local": "مفروض يرد بس",
+          "english": "He should just reply"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "ثلاثة معانٍ: الحصر، الاستدراك، والاكتفاء"
+    },
+    {
+      "id": 28,
+      "local_word": "زي",
+      "normalized_form": "زي",
+      "transliteration": "zayy",
+      "part_of_speech": "preposition",
+      "english_equivalents": [
+        "like",
+        "as"
+      ],
+      "meaning_ar": "مثل",
+      "contextual_meaning": "للتشبيه أو المثال",
+      "examples": [
+        {
+          "local": "شركة زي دي",
+          "english": "A company like this"
+        }
+      ],
+      "variants": [
+        "زيي"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 29,
+      "local_word": "كمان",
+      "normalized_form": "كمان",
+      "transliteration": "kaman",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "also",
+        "too",
+        "again"
+      ],
+      "meaning_ar": "أيضاً",
+      "contextual_meaning": "للإضافة",
+      "examples": [
+        {
+          "local": "الردس الثالث و الدرس الرابع نطقت FDEA studio خطاء في البداية صلحها ومرة كمان نطقتها SPSS",
+          "english": "Lessons three and four — it pronounced FDEA Studio wrong at the start, fix it, and once again it said it as SPSS"
+        }
+      ],
+      "variants": [
+        "كامان"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 30,
+      "local_word": "برضو",
+      "normalized_form": "برضو",
+      "transliteration": "bardu",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "also",
+        "still",
+        "anyway"
+      ],
+      "meaning_ar": "أيضاً / مع ذلك",
+      "contextual_meaning": "للإضافة أو التسليم بأمر",
+      "examples": [
+        {
+          "local": "اديني رابط المستودع برضو",
+          "english": "Give me the repo link too"
+        }
+      ],
+      "variants": [
+        "برضه",
+        "وبرضه"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 31,
+      "local_word": "لحد",
+      "normalized_form": "لحد",
+      "transliteration": "lahad",
+      "part_of_speech": "preposition",
+      "english_equivalents": [
+        "until",
+        "up to"
+      ],
+      "meaning_ar": "حتى / إلى",
+      "contextual_meaning": "للغاية الزمنية أو المكانية",
+      "examples": [
+        {
+          "local": "النقاط طوبها ل لحدي نهاية السطر",
+          "english": "Extend the dots to the end of the line"
+        }
+      ],
+      "variants": [
+        "لحدة",
+        "لحدي"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 32,
+      "local_word": "هسه",
+      "normalized_form": "هسه",
+      "transliteration": "hasse",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "now",
+        "right now"
+      ],
+      "meaning_ar": "الآن",
+      "contextual_meaning": "اللحظة الحالية",
+      "examples": [
+        {
+          "local": "انا ما اعرف يعني هسه حجم العينه دي هذه لازم تكون مبرمجه يعني ولا تشرح شرح نظري",
+          "english": "I don't know — now, this sample size, does it have to be programmed or explained theoretically?"
+        }
+      ],
+      "variants": [
+        "هسع",
+        "هسا"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 33,
+      "local_word": "دلوقتي",
+      "normalized_form": "دلوقتي",
+      "transliteration": "delwa'ti",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "now"
+      ],
+      "meaning_ar": "الآن",
+      "contextual_meaning": "الآن؛ مشتركة مع العامية المصرية",
+      "examples": [
+        {
+          "local": "بقت أسوأ صفحة دلوقتي",
+          "english": "It became the worst page now"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 34,
+      "local_word": "الحين",
+      "normalized_form": "الحين",
+      "transliteration": "al-hin",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "now",
+        "these days"
+      ],
+      "meaning_ar": "الآن / حالياً",
+      "contextual_meaning": "الوقت الراهن",
+      "examples": [
+        {
+          "local": "م بنقول الحين بنقول الان",
+          "english": "We don't say 'al-hin', we say 'al-an' (now)"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 35,
+      "local_word": "امبارح",
+      "normalized_form": "امبارح",
+      "transliteration": "imbarih",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "yesterday"
+      ],
+      "meaning_ar": "أمس",
+      "contextual_meaning": "اليوم السابق",
+      "examples": [
+        {
+          "local": "هسا ولا امبارح استلمت عبر ويسترن يونيون",
+          "english": "Now or rather yesterday, I received it via Western Union"
+        }
+      ],
+      "variants": [
+        "مبارح"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 36,
+      "local_word": "بكره",
+      "normalized_form": "بكره",
+      "transliteration": "bukra",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "tomorrow"
+      ],
+      "meaning_ar": "غداً",
+      "contextual_meaning": "اليوم التالي",
+      "examples": [
+        {
+          "local": "في الشهر يعني عايزهم يوم بكره طوالي",
+          "english": "In the month — I want them tomorrow, right away"
+        }
+      ],
+      "variants": [
+        "بكرة"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 37,
+      "local_word": "طوالي",
+      "normalized_form": "طوالي",
+      "transliteration": "tawali",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "immediately",
+        "right away"
+      ],
+      "meaning_ar": "فوراً / مباشرة",
+      "contextual_meaning": "بدون تأخير",
+      "examples": [
+        {
+          "local": "وارفع للمتجر طوالي",
+          "english": "And upload it to the store immediately"
+        }
+      ],
+      "variants": [
+        "طوال",
+        "وطوالي"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 38,
+      "local_word": "دايم",
+      "normalized_form": "دايم",
+      "transliteration": "dayem",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "always"
+      ],
+      "meaning_ar": "دائماً",
+      "contextual_meaning": "باستمرار",
+      "examples": [
+        {
+          "local": "لا خليها انا داير حل دايم مجاني",
+          "english": "No, keep it — I want a permanent free solution"
+        }
+      ],
+      "variants": [
+        "دايماً"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 39,
+      "local_word": "لسه",
+      "normalized_form": "لسه",
+      "transliteration": "lissa",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "still",
+        "not yet"
+      ],
+      "meaning_ar": "لا يزال / بعد",
+      "contextual_meaning": "للاستمرار أو عدم الحدوث بعد: 'لسه ما خلص'",
+      "examples": [
+        {
+          "local": "اكتب رسالة للدكتارة عايز يساعدوني في الخطاب المحتاجين لسه",
+          "english": "Write a message to the doctor; I want them to help me with the letter I still need"
+        }
+      ],
+      "variants": [
+        "لسا",
+        "لسعاتو"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 40,
+      "local_word": "بعدين",
+      "normalized_form": "بعدين",
+      "transliteration": "ba'den",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "later",
+        "then",
+        "afterwards"
+      ],
+      "meaning_ar": "لاحقاً / بعد ذلك",
+      "contextual_meaning": "للترتيب الزمني",
+      "examples": [
+        {
+          "local": "دي الرغبات بعدين",
+          "english": "These are the requests, then"
+        }
+      ],
+      "variants": [
+        "بعدها",
+        "بعديها",
+        "بعداك"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 41,
+      "local_word": "كتير",
+      "normalized_form": "كتير",
+      "transliteration": "kiter",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "a lot",
+        "very",
+        "many"
+      ],
+      "meaning_ar": "كثير",
+      "contextual_meaning": "للكمية أو الشدة: 'اتحسن كتيير'",
+      "examples": [
+        {
+          "local": "ركب بس م تختبر كتيير",
+          "english": "Install it but don't test it too much"
+        }
+      ],
+      "variants": [
+        "كتيير",
+        "كتييير",
+        "كتيرة"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "التطويل للتأكيد: كتييير"
+    },
+    {
+      "id": 42,
+      "local_word": "شوية",
+      "normalized_form": "شوية",
+      "transliteration": "shwayya",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "a little",
+        "a bit"
+      ],
+      "meaning_ar": "قليلاً",
+      "contextual_meaning": "كمية أو درجة صغيرة",
+      "examples": [
+        {
+          "local": "…خليها حماسي شوية خلي الإعلان حماسي شوية",
+          "english": "...make it a bit energetic, make the ad a bit energetic"
+        }
+      ],
+      "variants": [
+        "شويه"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 43,
+      "local_word": "زمان",
+      "normalized_form": "زمان",
+      "transliteration": "zaman",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "a long time ago",
+        "long ago"
+      ],
+      "meaning_ar": "منذ زمن",
+      "contextual_meaning": "للماضي البعيد",
+      "examples": [
+        {
+          "local": "اكتبه بتحب العاب زمان في المنشور وخلي من بدون انترنت وبدون اعلانات دي",
+          "english": "Write that it loves old-time games in the post, and mention it's without internet and without ads"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 44,
+      "local_word": "فورا",
+      "normalized_form": "فورا",
+      "transliteration": "fawran",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "immediately"
+      ],
+      "meaning_ar": "حالاً",
+      "contextual_meaning": "بدون تأخير",
+      "examples": [
+        {
+          "local": "كل البوتات الاشتغلت معاه في نفس المجموعات في آخر 48 ساعة تدخل حجر صحي احترازي فوراً",
+          "english": "All the bots that worked with it in the same groups in the last 48 hours go into precautionary quarantine immediately"
+        }
+      ],
+      "variants": [
+        "فوراً"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 45,
+      "local_word": "جدا",
+      "normalized_form": "جدا",
+      "transliteration": "jiddan",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "very",
+        "very much"
+      ],
+      "meaning_ar": "كثيراً",
+      "contextual_meaning": "لتأكيد الصفة",
+      "examples": [
+        {
+          "local": "حلو جدا انجز",
+          "english": "Very nice, get it done"
+        }
+      ],
+      "variants": [
+        "جداً"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 46,
+      "local_word": "مرة",
+      "normalized_form": "مرة",
+      "transliteration": "marra",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "very",
+        "once",
+        "one time"
+      ],
+      "meaning_ar": "جداً / ذات مرة",
+      "contextual_meaning": "بمعنى جداً: 'حلو مرة'، وأيضاً عدد المرات",
+      "examples": [
+        {
+          "local": "جرب مرة اخرى",
+          "english": "Try one more time"
+        }
+      ],
+      "variants": [
+        "مره"
+      ],
+      "register": "informal",
+      "confidence": 0.95,
+      "notes": "معنيان: التأكيد (جداً) ومرة واحدة"
+    },
+    {
+      "id": 47,
+      "local_word": "تقريبا",
+      "normalized_form": "تقريبا",
+      "transliteration": "taqriban",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "approximately",
+        "almost"
+      ],
+      "meaning_ar": "تقريباً",
+      "contextual_meaning": "للتقدير",
+      "examples": [
+        {
+          "local": "…تكتبه كويس النتائج في النتائج تقريبا ولا في حاجه زي دي كده…",
+          "english": "...write it well — the results go in the results section, approximately, or something like that..."
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 48,
+      "local_word": "غالبا",
+      "normalized_form": "غالبا",
+      "transliteration": "ghaliban",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "usually",
+        "mostly"
+      ],
+      "meaning_ar": "في الغالب",
+      "contextual_meaning": "للترجيح",
+      "examples": [
+        {
+          "local": "المنصة التي تقصدها غالباً هي Meta Business Suite",
+          "english": "The platform you mean is probably Meta Business Suite"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 49,
+      "local_word": "تمام",
+      "normalized_form": "تمام",
+      "transliteration": "tamam",
+      "part_of_speech": "interjection",
+      "english_equivalents": [
+        "ok",
+        "fine",
+        "perfect"
+      ],
+      "meaning_ar": "حسناً / ممتاز",
+      "contextual_meaning": "للموافقة أو التأكيد أن كل شيء على ما يرام",
+      "examples": [
+        {
+          "local": "تمام هل دخل",
+          "english": "Ok, did it go through?"
+        }
+      ],
+      "variants": [
+        "تاااام",
+        "تماما"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "تاااام بمدّ الألف للتأكيد"
+    },
+    {
+      "id": 50,
+      "local_word": "موافق",
+      "normalized_form": "موافق",
+      "transliteration": "mwafiq",
+      "part_of_speech": "interjection",
+      "english_equivalents": [
+        "agreed",
+        "ok"
+      ],
+      "meaning_ar": "موافق",
+      "contextual_meaning": "للموافقة على اقتراح",
+      "examples": [
+        {
+          "local": "خلاص موافق قدم لها ورسل لي اسكرين شوت",
+          "english": "Done, agreed — submit it to her and send me a screenshot"
+        }
+      ],
+      "variants": [
+        "اوافق",
+        "أوافق"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 51,
+      "local_word": "طيب",
+      "normalized_form": "طيب",
+      "transliteration": "tayyib",
+      "part_of_speech": "interjection",
+      "english_equivalents": [
+        "ok",
+        "well",
+        "alright"
+      ],
+      "meaning_ar": "حسناً",
+      "contextual_meaning": "للموافقة أو بدء الكلام أو الانتقال",
+      "examples": [
+        {
+          "local": "طيب الحل شنو",
+          "english": "Ok, what's the solution?"
+        }
+      ],
+      "variants": [
+        "طيبة"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 52,
+      "local_word": "ماشي",
+      "normalized_form": "ماشي",
+      "transliteration": "mashi",
+      "part_of_speech": "interjection",
+      "english_equivalents": [
+        "ok",
+        "fine",
+        "deal"
+      ],
+      "meaning_ar": "حسناً / موافق",
+      "contextual_meaning": "للموافقة أو القبول",
+      "examples": [
+        {
+          "local": "التعديل في fdea studio ماشي كيف",
+          "english": "How is the edit in FDEA Studio going?"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 53,
+      "local_word": "كويس",
+      "normalized_form": "كويس",
+      "transliteration": "kwayyis",
+      "part_of_speech": "adjective",
+      "english_equivalents": [
+        "good",
+        "fine",
+        "ok"
+      ],
+      "meaning_ar": "جيد",
+      "contextual_meaning": "للوصف أو الاطمئنان: 'كله كويس'",
+      "examples": [
+        {
+          "local": "بكالوريوس كويس خاص",
+          "english": "A bachelor's is fine, private"
+        }
+      ],
+      "variants": [
+        "كويسة"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 54,
+      "local_word": "ايوا",
+      "normalized_form": "ايوا",
+      "transliteration": "aywa",
+      "part_of_speech": "interjection",
+      "english_equivalents": [
+        "yes"
+      ],
+      "meaning_ar": "نعم",
+      "contextual_meaning": "للإيجاب والتأكيد",
+      "examples": [
+        {
+          "local": "ايوا ممكن",
+          "english": "Yes, possible"
+        }
+      ],
+      "variants": [
+        "ايوه",
+        "ايواا",
+        "أيوه"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 55,
+      "local_word": "اها",
+      "normalized_form": "اها",
+      "transliteration": "aha",
+      "part_of_speech": "interjection",
+      "english_equivalents": [
+        "what happened? / show me",
+        "I see"
+      ],
+      "meaning_ar": "وماذا حدث؟ / حسناً فهمت",
+      "contextual_meaning": "حدّدها المستخدم: 'لمن اقوليك اها معناها حصل شنو ووريني اسكرين'، وأيضاً بمعنى فهمت",
+      "examples": [
+        {
+          "local": "اها حصل شنو",
+          "english": "So what happened?"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "عند هذا المستخدم: طلب عرض النتيجة باسكرين"
+    },
+    {
+      "id": 56,
+      "local_word": "عادي",
+      "normalized_form": "عادي",
+      "transliteration": "adi",
+      "part_of_speech": "interjection",
+      "english_equivalents": [
+        "it's fine",
+        "normal",
+        "no problem"
+      ],
+      "meaning_ar": "لا بأس / عادي",
+      "contextual_meaning": "للتهوين أو القبول",
+      "examples": [
+        {
+          "local": "ممكن عادي تستخدم درايف",
+          "english": "It's fine, you can use Drive"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 57,
+      "local_word": "صدق",
+      "normalized_form": "صدق",
+      "transliteration": "sidiq",
+      "part_of_speech": "interjection",
+      "english_equivalents": [
+        "really?",
+        "honestly"
+      ],
+      "meaning_ar": "حقاً / صدقاً",
+      "contextual_meaning": "للتعجب أو التأكيد",
+      "examples": [
+        {
+          "local": "من خلال التقرير و ما شفته في المواقع دي شنو الناقص في FDEA بكل صدق",
+          "english": "From the report and what I saw on these sites, what is FDEA missing, honestly?"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 58,
+      "local_word": "والله",
+      "normalized_form": "والله",
+      "transliteration": "wallah",
+      "part_of_speech": "interjection",
+      "english_equivalents": [
+        "by God",
+        "really"
+      ],
+      "meaning_ar": "أقسم بالله",
+      "contextual_meaning": "للقسم أو التأكيد",
+      "examples": [
+        {
+          "local": "والله تمام، کتر خیرک.",
+          "english": "Really great, thank you very much."
+        }
+      ],
+      "variants": [
+        "واللهي"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 59,
+      "local_word": "حبيب",
+      "normalized_form": "حبيب",
+      "transliteration": "habib",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "dear",
+        "buddy"
+      ],
+      "meaning_ar": "حبيبي",
+      "contextual_meaning": "للمناداة الودية",
+      "examples": [
+        {
+          "local": "يا حبيب خلاص خلاص انسى انسى انسى ويندوز 7 بعدين هاي كويس",
+          "english": "Habibi, that's it, forget it, forget Windows 7 — anyway it's fine"
+        }
+      ],
+      "variants": [
+        "حبيبي"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 60,
+      "local_word": "اخوي",
+      "normalized_form": "اخوي",
+      "transliteration": "akhuya",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "my brother",
+        "bro"
+      ],
+      "meaning_ar": "أخي",
+      "contextual_meaning": "للمناداة الودية بين الرجال",
+      "examples": [
+        {
+          "local": "اخوي خبيب في السعودية",
+          "english": "My brother Khabib is in Saudi Arabia"
+        }
+      ],
+      "variants": [
+        "اخوك",
+        "اخي"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 61,
+      "local_word": "ياشاب",
+      "normalized_form": "ياشاب",
+      "transliteration": "ya shab",
+      "part_of_speech": "interjection",
+      "english_equivalents": [
+        "hey guys",
+        "hey man"
+      ],
+      "meaning_ar": "يا شباب",
+      "contextual_meaning": "للمناداة الجماعية الودية",
+      "examples": [
+        {
+          "local": "أما لو عندك حساب شخصي (وقف العربية ع جنب ياشاب 🤚😐)",
+          "english": "But if you have a personal account (park the car to the side, folks)"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 0.9,
+      "notes": ""
+    },
+    {
+      "id": 62,
+      "local_word": "السلام عليكم",
+      "normalized_form": "السلام عليكم",
+      "transliteration": "as-salamu alaykum",
+      "part_of_speech": "greeting",
+      "english_equivalents": [
+        "peace be upon you",
+        "hello"
+      ],
+      "meaning_ar": "تحية الإسلام",
+      "contextual_meaning": "التحية الافتتاحية",
+      "examples": [
+        {
+          "local": "السلام عليكم، وانا الطيب، عندي تطبيق اسمه الصرفا، بساعدك تعرف قروشك مشت وين.",
+          "english": "Peace be upon you, I'm Eltaieb, I have an app called Al-Sarfa, it helps you know where your money went"
+        }
+      ],
+      "variants": [
+        "سلام",
+        "سلامة"
+      ],
+      "register": "neutral",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 63,
+      "local_word": "الحمد لله",
+      "normalized_form": "الحمد لله",
+      "transliteration": "al-hamdu lillah",
+      "part_of_speech": "interjection",
+      "english_equivalents": [
+        "thank God",
+        "praise be to God"
+      ],
+      "meaning_ar": "شكر لله",
+      "contextual_meaning": "عند الفراغ من أمر أو الخبر الجيد",
+      "examples": [
+        {
+          "local": "مافي حاجة الحمد لله ولو علي بكون كلود غير محدود",
+          "english": "No problem, thank God, and if it were up to me I'd make Claude unlimited"
+        }
+      ],
+      "variants": [
+        "الحمدلله"
+      ],
+      "register": "neutral",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 64,
+      "local_word": "ان شاء الله",
+      "normalized_form": "ان شاء الله",
+      "transliteration": "in sha Allah",
+      "part_of_speech": "interjection",
+      "english_equivalents": [
+        "God willing"
+      ],
+      "meaning_ar": "بمشيئة الله",
+      "contextual_meaning": "للوعد أو التخطيط المستقبلي",
+      "examples": [
+        {
+          "local": "ان شاء الله",
+          "english": "God willing"
+        }
+      ],
+      "variants": [
+        "شاءالله",
+        "إن شاء الله"
+      ],
+      "register": "neutral",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 65,
+      "local_word": "تحياتنا",
+      "normalized_form": "تحياتنا",
+      "transliteration": "tahiyyatuna",
+      "part_of_speech": "greeting",
+      "english_equivalents": [
+        "regards",
+        "best regards"
+      ],
+      "meaning_ar": "تحياتنا",
+      "contextual_meaning": "لختم الرسائل الرسمية",
+      "examples": [
+        {
+          "local": "تحياتنا",
+          "english": "Regards"
+        }
+      ],
+      "variants": [
+        "تحياتي"
+      ],
+      "register": "formal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 66,
+      "local_word": "قال",
+      "normalized_form": "قال",
+      "transliteration": "gal",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to say",
+        "to tell"
+      ],
+      "meaning_ar": "قال",
+      "contextual_meaning": "قال/قلت/بقول/نقول",
+      "examples": [
+        {
+          "local": "قال تم الرفض راجع",
+          "english": "It said rejected, review it"
+        }
+      ],
+      "variants": [
+        "قلت",
+        "بقول",
+        "نقول",
+        "اقول",
+        "تقول",
+        "يقول"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 67,
+      "local_word": "عمل",
+      "normalized_form": "عمل",
+      "transliteration": "imil",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to do",
+        "to make"
+      ],
+      "meaning_ar": "فعل / صنع",
+      "contextual_meaning": "عملت/بعمل/بتعمل/يعمل",
+      "examples": [
+        {
+          "local": "كيف بتعمل كده",
+          "english": "How do you do that?"
+        }
+      ],
+      "variants": [
+        "عملت",
+        "بعمل",
+        "بتعمل",
+        "عملوا",
+        "العملتو"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 68,
+      "local_word": "سوّى",
+      "normalized_form": "سوى",
+      "transliteration": "sawwa",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to do",
+        "to make"
+      ],
+      "meaning_ar": "فعل / أحدث",
+      "contextual_meaning": "سوا/سويت بمعنى عمل",
+      "examples": [
+        {
+          "local": "سوا انجليزي او عربي",
+          "english": "Did it make it English or Arabic?"
+        }
+      ],
+      "variants": [
+        "سوا",
+        "سويت"
+      ],
+      "register": "informal",
+      "confidence": 0.9,
+      "notes": ""
+    },
+    {
+      "id": 69,
+      "local_word": "اشتغل",
+      "normalized_form": "اشتغل",
+      "transliteration": "ishtaghal",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to work",
+        "to work on"
+      ],
+      "meaning_ar": "عمل / اشتغل على",
+      "contextual_meaning": "اشتغلت/شغال/بشتغل/شغالة",
+      "examples": [
+        {
+          "local": "اشتغلت شكرا لك",
+          "english": "It worked, thank you"
+        }
+      ],
+      "variants": [
+        "شغال",
+        "بشتغل",
+        "تشتغل",
+        "شغالة",
+        "شغالين"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "شغال = يعمل الآن / يعمل (جهاز)"
+    },
+    {
+      "id": 70,
+      "local_word": "شاف",
+      "normalized_form": "شاف",
+      "transliteration": "shaf",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to see",
+        "to look"
+      ],
+      "meaning_ar": "رأى",
+      "contextual_meaning": "شفت/شوف/اشوف/نشوف",
+      "examples": [
+        {
+          "local": "شوف جا رد",
+          "english": "Look, a reply came"
+        }
+      ],
+      "variants": [
+        "شفت",
+        "شوف",
+        "اشوف",
+        "نشوف",
+        "بتشوف",
+        "تشوف"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "شوف أمر: انظر/تحقق"
+    },
+    {
+      "id": 71,
+      "local_word": "جاب",
+      "normalized_form": "جاب",
+      "transliteration": "jab",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to bring",
+        "to fetch"
+      ],
+      "meaning_ar": "أحضر",
+      "contextual_meaning": "جبت/جاني/بجيب/جابوها",
+      "examples": [
+        {
+          "local": "جاني طلب دخول",
+          "english": "A login request came to me"
+        }
+      ],
+      "variants": [
+        "جبت",
+        "جاني",
+        "بجيب",
+        "جابوها",
+        "وجبت",
+        "جبناه"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "جاني = أتاني/جاءني"
+    },
+    {
+      "id": 72,
+      "local_word": "رسل",
+      "normalized_form": "رسل",
+      "transliteration": "rasal",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to send"
+      ],
+      "meaning_ar": "أرسل",
+      "contextual_meaning": "رسلت/ارسل/برسل/رسلو",
+      "examples": [
+        {
+          "local": "ارسل لهم ده",
+          "english": "Send this to them"
+        }
+      ],
+      "variants": [
+        "رسلت",
+        "ارسل",
+        "برسل",
+        "رسلو",
+        "رسلها",
+        "الرسلتها"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 73,
+      "local_word": "بعت",
+      "normalized_form": "بعت",
+      "transliteration": "ba'at",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to send"
+      ],
+      "meaning_ar": "أرسل / بعث",
+      "contextual_meaning": "بعت/ابعتلي/اتبعت",
+      "examples": [
+        {
+          "local": "وهل بحتاج قروش زيادة و الحصص دي بقدر اتحكم بيها لو بعت ببنكك او استلمت في المكتب كاش",
+          "english": "And do I need extra money? These quotas I can control if I send via your bank or receive cash at the office"
+        }
+      ],
+      "variants": [
+        "ابعتلي",
+        "اتبعت"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 74,
+      "local_word": "كتب",
+      "normalized_form": "كتب",
+      "transliteration": "katab",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to write"
+      ],
+      "meaning_ar": "كتب",
+      "contextual_meaning": "كتبت/اكتب/تكتب",
+      "examples": [
+        {
+          "local": "اكتب لهذا البحث",
+          "english": "Write for this research"
+        }
+      ],
+      "variants": [
+        "كتبت",
+        "اكتب",
+        "كتبته",
+        "تكتبوا"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 75,
+      "local_word": "قرا",
+      "normalized_form": "قرا",
+      "transliteration": "qara",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to read"
+      ],
+      "meaning_ar": "قرأ",
+      "contextual_meaning": "اقرا/قريت/قراءة",
+      "examples": [
+        {
+          "local": "رسل رابط اقرا وارتقي",
+          "english": "Send the Iqra wa-Irtaqi link"
+        }
+      ],
+      "variants": [
+        "اقرا",
+        "اقرأ",
+        "قريت",
+        "يقرا"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 76,
+      "local_word": "فتح",
+      "normalized_form": "فتح",
+      "transliteration": "fatah",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to open"
+      ],
+      "meaning_ar": "فتح",
+      "contextual_meaning": "افتح/فتحته/يفتح",
+      "examples": [
+        {
+          "local": "افتح برابط عام",
+          "english": "Open it with a public link"
+        }
+      ],
+      "variants": [
+        "افتح",
+        "فتحه",
+        "فتحته",
+        "افتحها",
+        "افتحوا",
+        "مفتوح"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 77,
+      "local_word": "قفل",
+      "normalized_form": "قفل",
+      "transliteration": "qafal",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to close",
+        "to lock"
+      ],
+      "meaning_ar": "أغلق / قفل",
+      "contextual_meaning": "اقفل/بتقفل/يتقفل/مقفول",
+      "examples": [
+        {
+          "local": "اقفل اي حاجة",
+          "english": "Close everything"
+        }
+      ],
+      "variants": [
+        "اقفل",
+        "بتقفل",
+        "يتقفل",
+        "قفلت",
+        "مقفول",
+        "مغلق"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 78,
+      "local_word": "مسح",
+      "normalized_form": "مسح",
+      "transliteration": "masah",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to delete",
+        "to erase"
+      ],
+      "meaning_ar": "حذف / مسح",
+      "contextual_meaning": "امسح/امسحها",
+      "examples": [
+        {
+          "local": "امسح 4 5 1",
+          "english": "Delete 4, 5, 1"
+        }
+      ],
+      "variants": [
+        "امسح",
+        "امسحها"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "مترادف مع حذف"
+    },
+    {
+      "id": 79,
+      "local_word": "حذف",
+      "normalized_form": "حذف",
+      "transliteration": "hadhaf",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to delete"
+      ],
+      "meaning_ar": "حذف",
+      "contextual_meaning": "احذف/حذفته/تحذف",
+      "examples": [
+        {
+          "local": "حذفته و ثبته",
+          "english": "I deleted it and pinned it"
+        }
+      ],
+      "variants": [
+        "احذف",
+        "حذفته",
+        "حذفها",
+        "تحذفها"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 80,
+      "local_word": "نسخ",
+      "normalized_form": "نسخ",
+      "transliteration": "nasakh",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to copy"
+      ],
+      "meaning_ar": "نسخ",
+      "contextual_meaning": "انسخ/نسخه/وانسخه",
+      "examples": [
+        {
+          "local": "انسخ فيه كل النظلم كامل",
+          "english": "Copy the whole system into it"
+        }
+      ],
+      "variants": [
+        "انسخ",
+        "نسخه",
+        "وانسخه"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 81,
+      "local_word": "حفظ",
+      "normalized_form": "حفظ",
+      "transliteration": "hafiz",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to save",
+        "to keep"
+      ],
+      "meaning_ar": "حفظ",
+      "contextual_meaning": "احفظ/احفظه/بيحفظ",
+      "examples": [
+        {
+          "local": "اديني pdf احفظه من word",
+          "english": "Give me a PDF, save it from Word"
+        }
+      ],
+      "variants": [
+        "احفظ",
+        "احفظه",
+        "احفظها",
+        "بيحفظ",
+        "تخفظ (typo)"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "تخفظ خطأ إملائي شائع لتحفظ"
+    },
+    {
+      "id": 82,
+      "local_word": "سجل",
+      "normalized_form": "سجل",
+      "transliteration": "sajjal",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to record",
+        "to register",
+        "to log"
+      ],
+      "meaning_ar": "سجل",
+      "contextual_meaning": "سجل/سجله/مسجل",
+      "examples": [
+        {
+          "local": "سجلها لي بالسوداني",
+          "english": "Record it for me in Sudanese"
+        }
+      ],
+      "variants": [
+        "سجله",
+        "اسجل",
+        "مسجل",
+        "تسجل"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 83,
+      "local_word": "نزل",
+      "normalized_form": "نزل",
+      "transliteration": "nazzal",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to download",
+        "to upload/post",
+        "to go down"
+      ],
+      "meaning_ar": "نزّل / أنزل / نشر",
+      "contextual_meaning": "نزلت/نزله/ينزل؛ بمعنى حمّل من النت أو نشر محتوى",
+      "examples": [
+        {
+          "local": "نزله من هنا",
+          "english": "Download it from here"
+        }
+      ],
+      "variants": [
+        "نزلت",
+        "نزله",
+        "نزلو",
+        "نزلها",
+        "نزلته",
+        "نزلهم",
+        "انزل"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "سياقان: تنزيل ملف، ونشر منشور"
+    },
+    {
+      "id": 84,
+      "local_word": "رفع",
+      "normalized_form": "رفع",
+      "transliteration": "rafa'",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to upload",
+        "to lift"
+      ],
+      "meaning_ar": "رفع",
+      "contextual_meaning": "ارفع/رفعت/وارفعها",
+      "examples": [
+        {
+          "local": "ارفعها م مشكلة",
+          "english": "Upload it, no problem"
+        }
+      ],
+      "variants": [
+        "ارفع",
+        "رفعت",
+        "ارفعها",
+        "وارفعها",
+        "اترفعت",
+        "ترفع"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 85,
+      "local_word": "شال",
+      "normalized_form": "شال",
+      "transliteration": "shal",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to remove",
+        "to carry",
+        "to take away"
+      ],
+      "meaning_ar": "أزال / حمل",
+      "contextual_meaning": "شيل/اتشال/نشيل؛ في السياق التقني بمعنى احذف/أزل",
+      "examples": [
+        {
+          "local": "ساعات الدراسة شيل من الشهادة الجامعية و التفاصل",
+          "english": "Study hours — remove them from the university certificate and details"
+        }
+      ],
+      "variants": [
+        "شيل",
+        "اتشال",
+        "نشيل",
+        "شيليها"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 86,
+      "local_word": "حط",
+      "normalized_form": "حط",
+      "transliteration": "hatt",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to put",
+        "to place"
+      ],
+      "meaning_ar": "وضع",
+      "contextual_meaning": "حط/حطونا/وحط",
+      "examples": [
+        {
+          "local": "يعني في شنو ايوه حطونا كويس انه تونس تشوف التعقب والمعوقات…",
+          "english": "...yes, we put Tunisia well — look at the monitoring and the obstacles..."
+        }
+      ],
+      "variants": [
+        "حط",
+        "حطونا",
+        "وحط"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 87,
+      "local_word": "خلى",
+      "normalized_form": "خلى",
+      "transliteration": "khalla",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to let",
+        "to leave",
+        "to make (causative)"
+      ],
+      "meaning_ar": "ترك / جعل",
+      "contextual_meaning": "خليه/خليها/خليني/خلونا/تخلي",
+      "examples": [
+        {
+          "local": "لا لا خليه",
+          "english": "No no, leave it"
+        }
+      ],
+      "variants": [
+        "خليه",
+        "خليها",
+        "خليني",
+        "خلينا",
+        "خليك",
+        "خلونا",
+        "تخلي",
+        "اخلي"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 88,
+      "local_word": "لقى",
+      "normalized_form": "لقى",
+      "transliteration": "laqa",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to find"
+      ],
+      "meaning_ar": "وجد",
+      "contextual_meaning": "لقيت/تلقى/تلقاه/القاك",
+      "examples": [
+        {
+          "local": "وكم رد لقيت",
+          "english": "And how many replies did you get?"
+        }
+      ],
+      "variants": [
+        "لقيت",
+        "لقيته",
+        "لقيتها",
+        "تلقى",
+        "تلقاه",
+        "القاك"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 89,
+      "local_word": "عرف",
+      "normalized_form": "عرف",
+      "transliteration": "irif",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to know"
+      ],
+      "meaning_ar": "عرف",
+      "contextual_meaning": "عارف/اعرف/عرفت/بتعرف",
+      "examples": [
+        {
+          "local": "موقع magic code بتعرفه",
+          "english": "The Magic Code site, do you know it?"
+        }
+      ],
+      "variants": [
+        "عارف",
+        "اعرف",
+        "عرفت",
+        "بتعرف",
+        "بتعرفه",
+        "يعرف"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 90,
+      "local_word": "فهم",
+      "normalized_form": "فهم",
+      "transliteration": "fhim",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to understand"
+      ],
+      "meaning_ar": "فهم",
+      "contextual_meaning": "فهمت/افهم/فاهم/نفهم",
+      "examples": [
+        {
+          "local": "٧ م فهمته",
+          "english": "7 — I didn't understand it"
+        }
+      ],
+      "variants": [
+        "فهمت",
+        "افهم",
+        "فاهم",
+        "نفهم",
+        "فهمته",
+        "فهمتني"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 91,
+      "local_word": "جرب",
+      "normalized_form": "جرب",
+      "transliteration": "jarrab",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to try",
+        "to test"
+      ],
+      "meaning_ar": "جرب",
+      "contextual_meaning": "جرب/جربه/نجرب/اجرب",
+      "examples": [
+        {
+          "local": "جرب ده ١٩",
+          "english": "Try this, 19"
+        }
+      ],
+      "variants": [
+        "جرب",
+        "جربه",
+        "نجرب",
+        "اجرب",
+        "تجرب",
+        "بتجرب"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 92,
+      "local_word": "ركب",
+      "normalized_form": "ركب",
+      "transliteration": "rakkab",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to install",
+        "to assemble"
+      ],
+      "meaning_ar": "ركّب / ثبّت",
+      "contextual_meaning": "ركب/تركيب في سياق البرامج والأجهزة",
+      "examples": [
+        {
+          "local": "ركب بس م تختبر كتيير",
+          "english": "Install it but don't test it too much"
+        }
+      ],
+      "variants": [
+        "ركب",
+        "ركبت",
+        "تركيب"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 93,
+      "local_word": "صلح",
+      "normalized_form": "صلح",
+      "transliteration": "sallah",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to fix",
+        "to repair"
+      ],
+      "meaning_ar": "أصلح",
+      "contextual_meaning": "صلح/صلحها/اصلح",
+      "examples": [
+        {
+          "local": "اي صلح اي شي",
+          "english": "Yes, fix everything"
+        }
+      ],
+      "variants": [
+        "صلح",
+        "صلحها",
+        "اصلح",
+        "نصلح"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 94,
+      "local_word": "كمل",
+      "normalized_form": "كمل",
+      "transliteration": "kammal",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to continue",
+        "to complete"
+      ],
+      "meaning_ar": "أكمل",
+      "contextual_meaning": "كمل/اكمل/كاملة",
+      "examples": [
+        {
+          "local": "اكملها كلها ورسلها لي",
+          "english": "Finish all of them and send them to me"
+        }
+      ],
+      "variants": [
+        "كمل",
+        "اكمل",
+        "تكمل",
+        "نكمل",
+        "كاملة"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 95,
+      "local_word": "بدا",
+      "normalized_form": "بدا",
+      "transliteration": "bada",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to start",
+        "to begin"
+      ],
+      "meaning_ar": "بدأ",
+      "contextual_meaning": "بدا/بدت/نبدا/ابدأ",
+      "examples": [
+        {
+          "local": "…شوفه وابحث عنه و خلينا نبدا اول باول انا برسليك تصور من…",
+          "english": "...look at it and search for it, and let's start from the very beginning, I'll send you a concept..."
+        }
+      ],
+      "variants": [
+        "بدا",
+        "بدت",
+        "نبدا",
+        "ابدأ",
+        "يبدا"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 96,
+      "local_word": "خلص",
+      "normalized_form": "خلص",
+      "transliteration": "khallas",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to finish",
+        "to be done"
+      ],
+      "meaning_ar": "أنهى / انتهى",
+      "contextual_meaning": "خلصت/تخلص/نخلص",
+      "examples": [
+        {
+          "local": "حصل شنو خلصت ؟",
+          "english": "What happened, did it finish?"
+        }
+      ],
+      "variants": [
+        "خلص",
+        "خلصت",
+        "تخلص",
+        "نخلص"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "خلاص اسمها: انتهى الأمر"
+    },
+    {
+      "id": 97,
+      "local_word": "وصل",
+      "normalized_form": "وصل",
+      "transliteration": "wasal",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to arrive",
+        "to reach"
+      ],
+      "meaning_ar": "وصل",
+      "contextual_meaning": "وصلت/يوصل/توصلني",
+      "examples": [
+        {
+          "local": "اها وصلت وين حصل تطابق ولا لسا",
+          "english": "So where did you get to — did a match happen or not yet?"
+        }
+      ],
+      "variants": [
+        "وصلت",
+        "يوصل",
+        "وصلوا",
+        "توصلني"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "'وصلت وين' = كم تقدمت في المهمة"
+    },
+    {
+      "id": 98,
+      "local_word": "وقف",
+      "normalized_form": "وقف",
+      "transliteration": "waqaf",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to stop",
+        "to stand"
+      ],
+      "meaning_ar": "توقف / وقف",
+      "contextual_meaning": "وقفت/تقيف/يتوقف",
+      "examples": [
+        {
+          "local": "واصل ولا تتوقف",
+          "english": "Keep going, don't stop"
+        }
+      ],
+      "variants": [
+        "وقف",
+        "وقفت",
+        "تقيف",
+        "يتوقف",
+        "تتوقف"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 99,
+      "local_word": "رجع",
+      "normalized_form": "رجع",
+      "transliteration": "raja'",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to return",
+        "to bring back"
+      ],
+      "meaning_ar": "رجع / أعاد",
+      "contextual_meaning": "رجعت/يرجع/بترجع",
+      "examples": [
+        {
+          "local": "واقدر ارجع ليها",
+          "english": "And can I go back to it?"
+        }
+      ],
+      "variants": [
+        "رجعت",
+        "يرجع",
+        "بترجع",
+        "ارجع",
+        "ترجع"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 100,
+      "local_word": "مشى",
+      "normalized_form": "مشى",
+      "transliteration": "masha",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to go",
+        "to walk",
+        "to proceed"
+      ],
+      "meaning_ar": "مشى / ذهب",
+      "contextual_meaning": "امشي/تمشي/يمشي",
+      "examples": [
+        {
+          "local": "اضيفها فقط لكن م تمشي للخطوة،اببعديها",
+          "english": "Add them only, but don't proceed to the step — I'll do it later"
+        }
+      ],
+      "variants": [
+        "امشي",
+        "تمشي",
+        "يمشي",
+        "مشيت"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "'تمشي' أيضاً بمعنى تسير الأمور"
+    },
+    {
+      "id": 101,
+      "local_word": "قعد",
+      "normalized_form": "قعد",
+      "transliteration": "ga'ad",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to sit",
+        "to stay"
+      ],
+      "meaning_ar": "جلس / مكث",
+      "contextual_meaning": "قعدت/قاعد/بقعد",
+      "examples": [
+        {
+          "local": "قاعد هو اي",
+          "english": "He's there, yes"
+        }
+      ],
+      "variants": [
+        "قعدت",
+        "قاعد",
+        "بقعد"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "قاعد أيضاً بمعنى جالس/موجود"
+    },
+    {
+      "id": 102,
+      "local_word": "خد",
+      "normalized_form": "خد",
+      "transliteration": "khad",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to take"
+      ],
+      "meaning_ar": "أخذ",
+      "contextual_meaning": "خد/خذ/خدها/اخد",
+      "examples": [
+        {
+          "local": "هل ممكن اخد بايباب اخوي انا م عندي",
+          "english": "Can I take my brother's PayPal? I don't have one"
+        }
+      ],
+      "variants": [
+        "خد",
+        "خذ",
+        "خدها",
+        "اخد"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 103,
+      "local_word": "طلع",
+      "normalized_form": "طلع",
+      "transliteration": "talla'",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to take out",
+        "to show",
+        "to turn out"
+      ],
+      "meaning_ar": "أخرج / ظهر",
+      "contextual_meaning": "طلع/تطلع/اطلع/يطلع؛ أيضاً بمعنى اتضح",
+      "examples": [
+        {
+          "local": "اطلع وحاول تاني",
+          "english": "Get out and try again"
+        }
+      ],
+      "variants": [
+        "طلع",
+        "تطلع",
+        "اطلع",
+        "يطلع",
+        "واطلع"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 104,
+      "local_word": "دخل",
+      "normalized_form": "دخل",
+      "transliteration": "dakhal",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to enter",
+        "to log in"
+      ],
+      "meaning_ar": "دخل",
+      "contextual_meaning": "ادخل/دخول/حتدخل",
+      "examples": [
+        {
+          "local": "جاني طلب دخول",
+          "english": "A login request came to me"
+        }
+      ],
+      "variants": [
+        "ادخل",
+        "دخول",
+        "حتدخل",
+        "دخلت",
+        "تدخل"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "غالباً بمعنى تسجيل الدخول"
+    },
+    {
+      "id": 105,
+      "local_word": "خش",
+      "normalized_form": "خش",
+      "transliteration": "khash",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to enter",
+        "to go in"
+      ],
+      "meaning_ar": "ادخل",
+      "contextual_meaning": "خش/يخش/يخشو/تخش",
+      "examples": [
+        {
+          "local": "خش الجي ميل و شوف",
+          "english": "Go into Gmail and look"
+        }
+      ],
+      "variants": [
+        "خش",
+        "يخش",
+        "يخشو",
+        "تخش",
+        "خشه",
+        "وخش"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 106,
+      "local_word": "سمّى",
+      "normalized_form": "سمى",
+      "transliteration": "samma",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to name",
+        "to call"
+      ],
+      "meaning_ar": "سمّى",
+      "contextual_meaning": "سميه/سميها/بيسموه",
+      "examples": [
+        {
+          "local": "يعني تسميه شنو",
+          "english": "So what do you call it?"
+        }
+      ],
+      "variants": [
+        "سميه",
+        "سميها",
+        "تسميه",
+        "بيسموه",
+        "بنسميه"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 107,
+      "local_word": "حل",
+      "normalized_form": "حل",
+      "transliteration": "hall",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to solve",
+        "to fix"
+      ],
+      "meaning_ar": "حلّ",
+      "contextual_meaning": "حل/احلها/يحل/حليتها",
+      "examples": [
+        {
+          "local": "احلها كيف دي",
+          "english": "How do I solve this?"
+        }
+      ],
+      "variants": [
+        "حل",
+        "احلها",
+        "يحل",
+        "حلها",
+        "حليتها"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 108,
+      "local_word": "عدل",
+      "normalized_form": "عدل",
+      "transliteration": "addal",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to edit",
+        "to adjust",
+        "to fix"
+      ],
+      "meaning_ar": "عدّل",
+      "contextual_meaning": "عدل/عدله/عدلت/تعديل",
+      "examples": [
+        {
+          "local": "عدل في ده",
+          "english": "Edit this"
+        }
+      ],
+      "variants": [
+        "عدل",
+        "عدله",
+        "عدلت",
+        "تعدل",
+        "تعديل"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 109,
+      "local_word": "بدل",
+      "normalized_form": "بدل",
+      "transliteration": "baddal",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to change",
+        "to replace",
+        "instead of"
+      ],
+      "meaning_ar": "بدّل / بدلاً من",
+      "contextual_meaning": "بدل/تبديل/استبدال؛ واسم بمعنى بديل",
+      "examples": [
+        {
+          "local": "الصفحة ٣٢ يتم استبدالها بالصورة اسفلها",
+          "english": "Page 32 gets replaced with the image below it"
+        }
+      ],
+      "variants": [
+        "بدل",
+        "تبديل",
+        "استبدال",
+        "بديل",
+        "بدلا"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 110,
+      "local_word": "نفذ",
+      "normalized_form": "نفذ",
+      "transliteration": "naffadh",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to execute",
+        "to carry out"
+      ],
+      "meaning_ar": "نفّذ",
+      "contextual_meaning": "نفذ/نفذه/تنفيذ",
+      "examples": [
+        {
+          "local": "لا م تنفذها",
+          "english": "No, don't execute it"
+        }
+      ],
+      "variants": [
+        "نفذ",
+        "نفذه",
+        "تنفذ",
+        "تنفيذ"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 111,
+      "local_word": "راجع",
+      "normalized_form": "راجع",
+      "transliteration": "raja'",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to review",
+        "to check"
+      ],
+      "meaning_ar": "راجع",
+      "contextual_meaning": "راجع/اراجع/نراجع",
+      "examples": [
+        {
+          "local": "قال تم الرفض راجع",
+          "english": "It said rejected, review it"
+        }
+      ],
+      "variants": [
+        "راجع",
+        "اراجع",
+        "نراجع",
+        "اراجعها"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 112,
+      "local_word": "اتاكد",
+      "normalized_form": "اتاكد",
+      "transliteration": "it'akkad",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to make sure",
+        "to confirm"
+      ],
+      "meaning_ar": "تأكد",
+      "contextual_meaning": "تاكد/اتاكد/اكد؛ بلا همزة في الكتابة الشائعة",
+      "examples": [
+        {
+          "local": "اي اتاكد ١٠٠%",
+          "english": "Yes, I'm 100% sure"
+        }
+      ],
+      "variants": [
+        "تاكد",
+        "اتاكد",
+        "اكد",
+        "تأكد",
+        "ويتأكد"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "تاكد تهجئة شائعة بدون همزة"
+    },
+    {
+      "id": 113,
+      "local_word": "انتظر",
+      "normalized_form": "انتظر",
+      "transliteration": "intazar",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to wait"
+      ],
+      "meaning_ar": "انتظر",
+      "contextual_meaning": "انتظر/منتظرك/تنتظر",
+      "examples": [
+        {
+          "local": "تمام واصل منتظرك",
+          "english": "Ok, keep going, I'm waiting for you"
+        }
+      ],
+      "variants": [
+        "انتظر",
+        "منتظرك",
+        "تنتظر"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "منتظرك = في انتظارك"
+    },
+    {
+      "id": 114,
+      "local_word": "ختّ",
+      "normalized_form": "خت",
+      "transliteration": "khatt",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to put",
+        "to place"
+      ],
+      "meaning_ar": "وضع",
+      "contextual_meaning": "خته/ختها؛ سودانية خالصة بمعنى وضع",
+      "examples": [
+        {
+          "local": "لا افضل خته جواه عادي هل مكلف ؟",
+          "english": "No, I prefer to put it inside it, fine — is it costly?"
+        }
+      ],
+      "variants": [
+        "خته",
+        "ختها",
+        "وختها"
+      ],
+      "register": "informal",
+      "confidence": 0.9,
+      "notes": "سودانية صرفة؛ مرادفة لحط"
+    },
+    {
+      "id": 115,
+      "local_word": "زول",
+      "normalized_form": "زول",
+      "transliteration": "zol",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "person",
+        "guy",
+        "someone"
+      ],
+      "meaning_ar": "شخص",
+      "contextual_meaning": "أي شخص: 'أي زول بيقدر'",
+      "examples": [
+        {
+          "local": "الرابط ده بقدر اي زول يفتحه",
+          "english": "Can anyone open this link?"
+        }
+      ],
+      "variants": [
+        "الزول"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "سودانية صرفة"
+    },
+    {
+      "id": 116,
+      "local_word": "ناس",
+      "normalized_form": "ناس",
+      "transliteration": "nas",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "people",
+        "folks"
+      ],
+      "meaning_ar": "أشخاص / ناس",
+      "contextual_meaning": "جمع: 'ناس كتير'",
+      "examples": [
+        {
+          "local": "شوف ناس UCL ردو",
+          "english": "Look, the UCL people replied"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 117,
+      "local_word": "حاجة",
+      "normalized_form": "حاجة",
+      "transliteration": "haja",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "thing",
+        "something"
+      ],
+      "meaning_ar": "شيء",
+      "contextual_meaning": "أي شيء: 'عايز حاجة'",
+      "examples": [
+        {
+          "local": "اقفل اي حاجة",
+          "english": "Close everything"
+        }
+      ],
+      "variants": [
+        "حاجه",
+        "الحاجة",
+        "الحاجه",
+        "حاجات"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "جمعها حاجات"
+    },
+    {
+      "id": 118,
+      "local_word": "كلام",
+      "normalized_form": "كلام",
+      "transliteration": "kalam",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "talk",
+        "words",
+        "what was said"
+      ],
+      "meaning_ar": "حديث / كلام",
+      "contextual_meaning": "'الكلام ده' = هذا الحديث",
+      "examples": [
+        {
+          "local": "تمام بالتوفيق كلام طيب",
+          "english": "Ok, good luck, nice words"
+        }
+      ],
+      "variants": [
+        "كلامي",
+        "الكلام"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 119,
+      "local_word": "شغل",
+      "normalized_form": "شغل",
+      "transliteration": "shughl",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "work",
+        "job"
+      ],
+      "meaning_ar": "عمل",
+      "contextual_meaning": "'الشغل ده' = هذا العمل",
+      "examples": [
+        {
+          "local": "وما في شغل",
+          "english": "And there's no work"
+        }
+      ],
+      "variants": [
+        "شغلي",
+        "الشغل",
+        "شغلك"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 120,
+      "local_word": "قروش",
+      "normalized_form": "قروش",
+      "transliteration": "gurush",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "money"
+      ],
+      "meaning_ar": "أموال / نقود",
+      "contextual_meaning": "جمع قرش: 'قروشك مشت وين'",
+      "examples": [
+        {
+          "local": "لا عندي قروش",
+          "english": "No, I have money"
+        }
+      ],
+      "variants": [
+        "قروشك",
+        "القروش"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "سودانية شائعة للمال"
+    },
+    {
+      "id": 121,
+      "local_word": "مصاري",
+      "normalized_form": "مصاري",
+      "transliteration": "masari",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "money"
+      ],
+      "meaning_ar": "مال",
+      "contextual_meaning": "'مصاريفك' = نفقاتك",
+      "examples": [
+        {
+          "local": "اصرف مصاريفك واضحة، سجل كل صرفة وشوف قروشك مشت وين.",
+          "english": "Spend with your expenses clear: record every expense and see where your money went."
+        }
+      ],
+      "variants": [
+        "مصاريف",
+        "مصاريفك",
+        "مصروفات"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "مصاريف = النفقات"
+    },
+    {
+      "id": 122,
+      "local_word": "صرفة",
+      "normalized_form": "صرفة",
+      "transliteration": "sarfa",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "an expense",
+        "spending"
+      ],
+      "meaning_ar": "مصروف / نفقة",
+      "contextual_meaning": "كل مصروف يومي: 'سجل كل صرفة'",
+      "examples": [
+        {
+          "local": "تطبيق الصرفة حصل فيه شنو",
+          "english": "What happened with the Al-Sarfa app?"
+        }
+      ],
+      "variants": [
+        "الصرفة"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "اسم تطبيق المستخدم (الصرفة) مبني عليها"
+    },
+    {
+      "id": 123,
+      "local_word": "جنيه",
+      "normalized_form": "جنيه",
+      "transliteration": "jineh",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "pound (currency)"
+      ],
+      "meaning_ar": "جنيه",
+      "contextual_meaning": "العملة السودانية",
+      "examples": [
+        {
+          "local": "250 الف جنيه سوداني",
+          "english": "250 thousand Sudanese pounds"
+        }
+      ],
+      "variants": [],
+      "register": "neutral",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 124,
+      "local_word": "عربية",
+      "normalized_form": "عربية",
+      "transliteration": "arabiyya",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "car"
+      ],
+      "meaning_ar": "سيارة",
+      "contextual_meaning": "في السودان العربية = السيارة",
+      "examples": [
+        {
+          "local": "وتلت للعربية",
+          "english": "And a third for the car"
+        }
+      ],
+      "variants": [
+        "عربيه"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "سودانية: سيارة وليست عربياً"
+    },
+    {
+      "id": 125,
+      "local_word": "تلفون",
+      "normalized_form": "تلفون",
+      "transliteration": "tilifon",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "phone",
+        "mobile"
+      ],
+      "meaning_ar": "هاتف",
+      "contextual_meaning": "الهاتف المحمول",
+      "examples": [
+        {
+          "local": "عشان فو فقدت التلفون",
+          "english": "Because — I lost the phone"
+        }
+      ],
+      "variants": [
+        "التلفون",
+        "تلفوني"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 126,
+      "local_word": "جوال",
+      "normalized_form": "جوال",
+      "transliteration": "jawwal",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "mobile phone"
+      ],
+      "meaning_ar": "هاتف محمول",
+      "contextual_meaning": "الهاتف المحمول",
+      "examples": [
+        {
+          "local": "طلبات وحجوزات من جوال عملائك السلام عليكم ورحمة الله",
+          "english": "Orders and reservations from your customers' phones — peace be upon you"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 127,
+      "local_word": "لقطة",
+      "normalized_form": "لقطة",
+      "transliteration": "laqta",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "screenshot",
+        "snapshot"
+      ],
+      "meaning_ar": "لقطة شاشة",
+      "contextual_meaning": "صورة الشاشة؛ واسكرين بنفس المعنى",
+      "examples": [
+        {
+          "local": "شغل الword من اللقطة",
+          "english": "Run Word from the screenshot"
+        }
+      ],
+      "variants": [
+        "لقطات"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 128,
+      "local_word": "اسكرين",
+      "normalized_form": "اسكرين",
+      "transliteration": "iskrin",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "screenshot"
+      ],
+      "meaning_ar": "لقطة شاشة",
+      "contextual_meaning": "اختصار screenshot؛ 'وريني اسكرين'",
+      "examples": [
+        {
+          "local": "و وريني اسكرين",
+          "english": "And show me a screenshot"
+        }
+      ],
+      "variants": [
+        "سكرين",
+        "شوت"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "دخيلة إنجليزية مستقرة في الاستعمال"
+    },
+    {
+      "id": 129,
+      "local_word": "بوست",
+      "normalized_form": "بوست",
+      "transliteration": "bost",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "post (social media)"
+      ],
+      "meaning_ar": "منشور",
+      "contextual_meaning": "منشور فيسبوك",
+      "examples": [
+        {
+          "local": "في البوست دا زيتونة الربح من فيسبوك من الألف لياء (حتى لو كنت في السودان) ⭕ أولاً: لو عندك صفحة فإنت تمام",
+          "english": "In this post, Zaytouna: earning from Facebook from A to Z (even if you're in Sudan)"
+        }
+      ],
+      "variants": [
+        "البوست"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "دخيلة إنجليزية"
+    },
+    {
+      "id": 130,
+      "local_word": "بوت",
+      "normalized_form": "بوت",
+      "transliteration": "bot",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "bot"
+      ],
+      "meaning_ar": "روبوت محادثة",
+      "contextual_meaning": "بوت تيليغرام/واتساب",
+      "examples": [
+        {
+          "local": "هل انت مجرد بوت واتساب ؟",
+          "english": "Are you just a WhatsApp bot?"
+        }
+      ],
+      "variants": [
+        "البوت",
+        "البوتات"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 131,
+      "local_word": "درايف",
+      "normalized_form": "درايف",
+      "transliteration": "draiv",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "Google Drive"
+      ],
+      "meaning_ar": "جوجل درايف",
+      "contextual_meaning": "التخزين السحابي: 'ارفعها في الدرايف'",
+      "examples": [
+        {
+          "local": "لا iso درايف",
+          "english": "No, the ISO on Drive"
+        }
+      ],
+      "variants": [
+        "الدرايف",
+        "درايفي",
+        "درايفك"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 132,
+      "local_word": "ايميل",
+      "normalized_form": "ايميل",
+      "transliteration": "imel",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "email"
+      ],
+      "meaning_ar": "بريد إلكتروني",
+      "contextual_meaning": "'ابعتلي على الايميل'",
+      "examples": [
+        {
+          "local": "رسلو لي ايميل",
+          "english": "Send me an email"
+        }
+      ],
+      "variants": [
+        "الايميل",
+        "ايميلي",
+        "ايميلك",
+        "بالايميل"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 133,
+      "local_word": "واتساب",
+      "normalized_form": "واتساب",
+      "transliteration": "watsab",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "WhatsApp"
+      ],
+      "meaning_ar": "واتساب",
+      "contextual_meaning": "تطبيق المراسلة",
+      "examples": [
+        {
+          "local": "هل انت مجرد بوت واتساب ؟",
+          "english": "Are you just a WhatsApp bot?"
+        }
+      ],
+      "variants": [
+        "الواتساب",
+        "بواتساب"
+      ],
+      "register": "neutral",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 134,
+      "local_word": "سيرفر",
+      "normalized_form": "سيرفر",
+      "transliteration": "sirfir",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "server"
+      ],
+      "meaning_ar": "خادم",
+      "contextual_meaning": "خادم الاستضافة",
+      "examples": [
+        {
+          "local": "شغل السيرفر للبوت",
+          "english": "Run the server for the bot"
+        }
+      ],
+      "variants": [
+        "السيرفر"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 135,
+      "local_word": "كود",
+      "normalized_form": "كود",
+      "transliteration": "kod",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "code"
+      ],
+      "meaning_ar": "شيفرة برمجية",
+      "contextual_meaning": "'الكود ده' = هذه الشيفرة",
+      "examples": [
+        {
+          "local": "اديني كود تاني",
+          "english": "Give me another code"
+        }
+      ],
+      "variants": [
+        "الكود",
+        "كودته",
+        "بالكود"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 136,
+      "local_word": "سكربت",
+      "normalized_form": "سكربت",
+      "transliteration": "skribt",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "script"
+      ],
+      "meaning_ar": "نص برمجي",
+      "contextual_meaning": "سكربت بايثون/شل",
+      "examples": [
+        {
+          "local": "امشي جوجول اسكربت بعد يطلعه و نفذه هناك انسخه وامشي جوجول اسكربت بعد يطلع ونفذه هناك",
+          "english": "Go to Google Apps Script, after it produces it, execute it there, copy it..."
+        }
+      ],
+      "variants": [
+        "اسكربت"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 137,
+      "local_word": "مستودع",
+      "normalized_form": "مستودع",
+      "transliteration": "mustawda'",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "repository (repo)"
+      ],
+      "meaning_ar": "مستودع أكواد",
+      "contextual_meaning": "مستودع جيتهاب: 'اختها عندك في مستودعك'",
+      "examples": [
+        {
+          "local": "المستودع خلي خاص",
+          "english": "Keep the repository private"
+        }
+      ],
+      "variants": [
+        "مستودعك",
+        "مستودعي",
+        "المستودع"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "مصطلح تقني بصياغة محلية"
+    },
+    {
+      "id": 138,
+      "local_word": "محاكي",
+      "normalized_form": "محاكي",
+      "transliteration": "muhaki",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "emulator"
+      ],
+      "meaning_ar": "محاكي",
+      "contextual_meaning": "محاكي أندرويد/النظام",
+      "examples": [
+        {
+          "local": "الصورة دي رسمتها ولا من محاكي حقيقي",
+          "english": "Did you draw this image or is it from a real emulator?"
+        }
+      ],
+      "variants": [
+        "المحاكي"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 139,
+      "local_word": "لعبة",
+      "normalized_form": "لعبة",
+      "transliteration": "li'ba",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "game"
+      ],
+      "meaning_ar": "لعبة",
+      "contextual_meaning": "'اللعبة دي'",
+      "examples": [
+        {
+          "local": "واصلا اللعبة م مكلفة",
+          "english": "And actually the game isn't expensive"
+        }
+      ],
+      "variants": [
+        "اللعبة"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 140,
+      "local_word": "جولة",
+      "normalized_form": "جولة",
+      "transliteration": "jola",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "round (of a game)"
+      ],
+      "meaning_ar": "دور / جولة",
+      "contextual_meaning": "جولة لعب: 'الجولة الجاية'",
+      "examples": [
+        {
+          "local": "تمام منتظرك و اشتغل لا تتوقف ابدا ولا تسالني اشتغل كل الجولات بدون ترجع لي حتى تحصل على تطابق تاااام 100%",
+          "english": "Ok, I'm waiting for you — keep working, don't stop at all and don't ask me; run all the rounds without coming back to me until you get a full match"
+        }
+      ],
+      "variants": [
+        "الجولة",
+        "الجولات"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 141,
+      "local_word": "اغنية",
+      "normalized_form": "اغنية",
+      "transliteration": "ughniya",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "song"
+      ],
+      "meaning_ar": "أغنية",
+      "contextual_meaning": "'الاغنية دي'",
+      "examples": [
+        {
+          "local": "وايضا طلبت منه اغنية بدل يشوف اسرع طريقة يديني الاغنية برسل لي اسكرين شوت بدون اطلب انا",
+          "english": "And also I asked him for a song; instead of finding the fastest way to give me the song, he sends me a screenshot without me asking"
+        }
+      ],
+      "variants": [
+        "الاغنية"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 142,
+      "local_word": "فاتورة",
+      "normalized_form": "فاتورة",
+      "transliteration": "fatura",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "invoice",
+        "bill"
+      ],
+      "meaning_ar": "فاتورة",
+      "contextual_meaning": "فاتورة شراء أو خدمة",
+      "examples": [
+        {
+          "local": "ابحث عن شركة فاتورة",
+          "english": "Search for a company called Fatura"
+        }
+      ],
+      "variants": [
+        "الفاتورة"
+      ],
+      "register": "neutral",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 143,
+      "local_word": "معلم",
+      "normalized_form": "معلم",
+      "transliteration": "mu'allim",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "expert",
+        "boss",
+        "craftsman"
+      ],
+      "meaning_ar": "خبير / صاحب حرفة",
+      "contextual_meaning": "بمعنى الخبير الماهر أو الزعيم",
+      "examples": [
+        {
+          "local": "يا معلم من الاستبيان ده",
+          "english": "Hey maestro, from this questionnaire..."
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 0.9,
+      "notes": "سودانية: الخبير/الكبير في المجال"
+    },
+    {
+      "id": 144,
+      "local_word": "مشوار",
+      "normalized_form": "مشوار",
+      "transliteration": "mishwar",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "trip",
+        "errand",
+        "ride"
+      ],
+      "meaning_ar": "رحلة قصيرة / مهمة",
+      "contextual_meaning": "رحلة أو مهمة خارجية: 'المشوار ده'",
+      "examples": [
+        {
+          "local": "…منصرفات على العربية ومنصرفات على المشوار بعد ما أنا وقفت تاني أي…",
+          "english": "...expenses on the car and expenses on the trip after I stopped again..."
+        }
+      ],
+      "variants": [
+        "المشوار"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 145,
+      "local_word": "رحلة",
+      "normalized_form": "رحلة",
+      "transliteration": "rihla",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "trip",
+        "journey"
+      ],
+      "meaning_ar": "رحلة",
+      "contextual_meaning": "'الرحلة دي'",
+      "examples": [
+        {
+          "local": "وخش معاه فب رحلة بحث",
+          "english": "And go into a research trip with it"
+        }
+      ],
+      "variants": [
+        "الرحلة",
+        "الرحله"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 146,
+      "local_word": "زين",
+      "normalized_form": "زين",
+      "transliteration": "zen",
+      "part_of_speech": "adjective",
+      "english_equivalents": [
+        "good",
+        "fine",
+        "well"
+      ],
+      "meaning_ar": "جيد / حسن",
+      "contextual_meaning": "سودانية صرفة: 'وصلت زين'",
+      "examples": [
+        {
+          "local": "وصلت زين",
+          "english": "It arrived well"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "سودانية خالصة بمعنى جيد"
+    },
+    {
+      "id": 147,
+      "local_word": "حلو",
+      "normalized_form": "حلو",
+      "transliteration": "hilu",
+      "part_of_speech": "adjective",
+      "english_equivalents": [
+        "nice",
+        "good",
+        "beautiful"
+      ],
+      "meaning_ar": "جميل / جيد",
+      "contextual_meaning": "للمدح العام",
+      "examples": [
+        {
+          "local": "حلو جدا انجز",
+          "english": "Very nice, get it done"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 148,
+      "local_word": "فخم",
+      "normalized_form": "فخم",
+      "transliteration": "fakhm",
+      "part_of_speech": "adjective",
+      "english_equivalents": [
+        "luxurious",
+        "top-notch"
+      ],
+      "meaning_ar": "فاخر / راقٍ",
+      "contextual_meaning": "للمدح القوي",
+      "examples": [
+        {
+          "local": "ايضا ارفق صور بالانجليزي حوله لالانجليزي استخدم lang en وكم صورة استخدم وصمم فيديو موشن قرافيك مع فويس اوفر انجليزي فخم",
+          "english": "Also attach English images, convert it to English, use lang en, and how many images? And design a motion graphics video with a classy English voice-over"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 149,
+      "local_word": "ساهل",
+      "normalized_form": "ساهل",
+      "transliteration": "sahil",
+      "part_of_speech": "adjective",
+      "english_equivalents": [
+        "easy",
+        "simple"
+      ],
+      "meaning_ar": "سهل",
+      "contextual_meaning": "بمعنى سهل/بسيط",
+      "examples": [
+        {
+          "local": "وخلي التصميم ساهل وجميل",
+          "english": "And keep the design simple and nice"
+        }
+      ],
+      "variants": [
+        "ساهلة",
+        "اسهل"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "اللهجة تقول ساهل بدل سهل أحياناً"
+    },
+    {
+      "id": 150,
+      "local_word": "سريع",
+      "normalized_form": "سريع",
+      "transliteration": "sari'",
+      "part_of_speech": "adjective",
+      "english_equivalents": [
+        "fast",
+        "quick"
+      ],
+      "meaning_ar": "سريع",
+      "contextual_meaning": "للسرعة",
+      "examples": [
+        {
+          "local": "هل فتحو معاك سريع؟",
+          "english": "Did it open fast for you?"
+        }
+      ],
+      "variants": [
+        "سريعة",
+        "اسرع"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 151,
+      "local_word": "بطيء",
+      "normalized_form": "بطيء",
+      "transliteration": "bati'",
+      "part_of_speech": "adjective",
+      "english_equivalents": [
+        "slow"
+      ],
+      "meaning_ar": "بطيء",
+      "contextual_meaning": "'النت بطيء'؛ تُكتب بطئي",
+      "examples": [
+        {
+          "local": "ليه انت بطئي م فاهم؟",
+          "english": "Why are you slow, I don't get it?"
+        }
+      ],
+      "variants": [
+        "بطئي",
+        "بطيئة"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "بطئي تهجئة شائعة"
+    },
+    {
+      "id": 152,
+      "local_word": "قوي",
+      "normalized_form": "قوي",
+      "transliteration": "gawi",
+      "part_of_speech": "adjective",
+      "english_equivalents": [
+        "strong",
+        "powerful",
+        "very good"
+      ],
+      "meaning_ar": "قوي",
+      "contextual_meaning": "للقوة أو الإتقان",
+      "examples": [
+        {
+          "local": "لا قويهن ينزلوها و يعمو تقيم",
+          "english": "No, strengthen them, let them download it and leave a review"
+        }
+      ],
+      "variants": [
+        "قوية"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 153,
+      "local_word": "صعب",
+      "normalized_form": "صعب",
+      "transliteration": "sa'b",
+      "part_of_speech": "adjective",
+      "english_equivalents": [
+        "difficult",
+        "hard"
+      ],
+      "meaning_ar": "صعب",
+      "contextual_meaning": "للصعوبة",
+      "examples": [
+        {
+          "local": "بدلاً من أن تكون لديك مئات الملفات البرمجية التي يصعب تتبعها",
+          "english": "Instead of having hundreds of code files that are hard to track"
+        }
+      ],
+      "variants": [
+        "صعبة",
+        "صعوبة"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 154,
+      "local_word": "واضح",
+      "normalized_form": "واضح",
+      "transliteration": "wadih",
+      "part_of_speech": "adjective",
+      "english_equivalents": [
+        "clear",
+        "obvious"
+      ],
+      "meaning_ar": "واضح",
+      "contextual_meaning": "'واضح الفرق'",
+      "examples": [
+        {
+          "local": "احذف احذف غير واضح.",
+          "english": "Delete it, delete it — not clear."
+        }
+      ],
+      "variants": [
+        "واضحة"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 155,
+      "local_word": "جاهز",
+      "normalized_form": "جاهز",
+      "transliteration": "jahiz",
+      "part_of_speech": "adjective",
+      "english_equivalents": [
+        "ready"
+      ],
+      "meaning_ar": "جاهز",
+      "contextual_meaning": "للجاهزية",
+      "examples": [
+        {
+          "local": "اي لانو في اصناف يومي بشتريها تكون جاهزة",
+          "english": "Yes, because there are items I buy daily that come ready-made"
+        }
+      ],
+      "variants": [
+        "جاهزة"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 156,
+      "local_word": "ناقص",
+      "normalized_form": "ناقص",
+      "transliteration": "naqis",
+      "part_of_speech": "adjective",
+      "english_equivalents": [
+        "missing",
+        "incomplete"
+      ],
+      "meaning_ar": "ناقص",
+      "contextual_meaning": "'في حاجة ناقصة'",
+      "examples": [
+        {
+          "local": "انا م داير حاجة ناقصة",
+          "english": "I don't want something incomplete"
+        }
+      ],
+      "variants": [
+        "ناقصة",
+        "ناقصه"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 157,
+      "local_word": "رخيص",
+      "normalized_form": "رخيص",
+      "transliteration": "rakhis",
+      "part_of_speech": "adjective",
+      "english_equivalents": [
+        "cheap"
+      ],
+      "meaning_ar": "رخيص",
+      "contextual_meaning": "للسعر المنخفض",
+      "examples": [
+        {
+          "local": "هل في ارخص من كده فتش",
+          "english": "Is there anything cheaper than that? Search"
+        }
+      ],
+      "variants": [
+        "ارخص"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 158,
+      "local_word": "مريب",
+      "normalized_form": "مريب",
+      "transliteration": "mrib",
+      "part_of_speech": "adjective",
+      "english_equivalents": [
+        "suspicious",
+        "dodgy"
+      ],
+      "meaning_ar": "مشبوه",
+      "contextual_meaning": "للشك في موقع أو رابط",
+      "examples": [
+        {
+          "local": "سياسة الخصوصية هل يبدو هذا النموذج مريبًا",
+          "english": "Privacy policy — does this form look suspicious?"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 159,
+      "local_word": "شاغال",
+      "normalized_form": "شاغال",
+      "transliteration": "shaghal",
+      "part_of_speech": "adjective",
+      "english_equivalents": [
+        "busy",
+        "occupied"
+      ],
+      "meaning_ar": "مشغول",
+      "contextual_meaning": "'انا شاغال' = أنا مشغول",
+      "examples": [
+        {
+          "local": "في ويندوز شاغال",
+          "english": "It works on Windows"
+        }
+      ],
+      "variants": [
+        "الشاغال"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "يختلف عن شغال (يعمل)"
+    },
+    {
+      "id": 160,
+      "local_word": "مفيد",
+      "normalized_form": "مفيد",
+      "transliteration": "mufid",
+      "part_of_speech": "adjective",
+      "english_equivalents": [
+        "useful"
+      ],
+      "meaning_ar": "مفيد",
+      "contextual_meaning": "للفائدة",
+      "examples": [
+        {
+          "local": "شنو ارخص vps و ai model اقدر اعمل بيه نفس instinct وبحتاج لشنو والمهارات الحتكون مفيدة يستخدم المتصفح و يكتب الكود و يرسل البريد",
+          "english": "What's the cheapest VPS and AI model I can use to make something like Instinct, and what do I need, and the skills that will be useful..."
+        }
+      ],
+      "variants": [
+        "مفيدة"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 161,
+      "local_word": "معقول",
+      "normalized_form": "معقول",
+      "transliteration": "ma'gul",
+      "part_of_speech": "adjective",
+      "english_equivalents": [
+        "reasonable",
+        "makes sense"
+      ],
+      "meaning_ar": "منطقي / مقبول",
+      "contextual_meaning": "للاستساغة",
+      "examples": [
+        {
+          "local": "بس م تعرضها للحظر بالنشر الكتيير شي معقول",
+          "english": "But don't expose it to a ban with too much posting — something reasonable"
+        }
+      ],
+      "variants": [
+        "معقولة"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 162,
+      "local_word": "عالي",
+      "normalized_form": "عالي",
+      "transliteration": "ali",
+      "part_of_speech": "adjective",
+      "english_equivalents": [
+        "high",
+        "loud"
+      ],
+      "meaning_ar": "مرتفع / عالٍ",
+      "contextual_meaning": "للارتفاع أو الصوت العالي",
+      "examples": [
+        {
+          "local": "ثم نجمع النتائج لنحصل على حاصل الضرب المطلوب بدقة عالية",
+          "english": "Then we combine the results to get the required product with high precision"
+        }
+      ],
+      "variants": [
+        "عالية"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 163,
+      "local_word": "ادا",
+      "normalized_form": "ادا",
+      "transliteration": "adda",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to give"
+      ],
+      "meaning_ar": "أعطى",
+      "contextual_meaning": "اديني/اديك/يديني/تديني",
+      "examples": [
+        {
+          "local": "طيب اديني ليه",
+          "english": "Ok, give it to me, why?"
+        }
+      ],
+      "variants": [
+        "اديني",
+        "اديك",
+        "يديني",
+        "تديني",
+        "اديه"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 164,
+      "local_word": "عايز",
+      "normalized_form": "عايز",
+      "transliteration": "ayiz",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to want"
+      ],
+      "meaning_ar": "يريد",
+      "contextual_meaning": "عايز/عايزة/عايزين/عاوزك",
+      "examples": [
+        {
+          "local": "عايز لجؤب مجات",
+          "english": "I want an answer, please"
+        }
+      ],
+      "variants": [
+        "عايزة",
+        "عايزين",
+        "عاوزك",
+        "عايزك",
+        "عايزه"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 165,
+      "local_word": "داير",
+      "normalized_form": "داير",
+      "transliteration": "dayir",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to want"
+      ],
+      "meaning_ar": "يريد",
+      "contextual_meaning": "داير/دايرة/دايرين؛ سودانية صرفة",
+      "examples": [
+        {
+          "local": "لا لا م داير",
+          "english": "No no, I don't want it"
+        }
+      ],
+      "variants": [
+        "دايرة",
+        "دايرين",
+        "دايرك",
+        "دايره"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "سودانية خالصة بمعنى يريد"
+    },
+    {
+      "id": 166,
+      "local_word": "محتاج",
+      "normalized_form": "محتاج",
+      "transliteration": "mihtaj",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to need"
+      ],
+      "meaning_ar": "يحتاج",
+      "contextual_meaning": "محتاج/بحتاج/محتاجين",
+      "examples": [
+        {
+          "local": "احذفه م بحتاج ليه",
+          "english": "Delete it, I don't need it"
+        }
+      ],
+      "variants": [
+        "بحتاج",
+        "محتاجين",
+        "محتاجة"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 167,
+      "local_word": "لازم",
+      "normalized_form": "لازم",
+      "transliteration": "lazim",
+      "part_of_speech": "particle",
+      "english_equivalents": [
+        "must",
+        "have to"
+      ],
+      "meaning_ar": "يجب",
+      "contextual_meaning": "للوجوب: 'لازم تعمل كده'",
+      "examples": [
+        {
+          "local": "لازم اصل ل 1000 دولار",
+          "english": "I have to reach $1000"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 168,
+      "local_word": "مفروض",
+      "normalized_form": "مفروض",
+      "transliteration": "mafrud",
+      "part_of_speech": "particle",
+      "english_equivalents": [
+        "should",
+        "supposed to"
+      ],
+      "meaning_ar": "المفترض / يجب",
+      "contextual_meaning": "للتوقع أو الوجوب: 'مفروض يشتغل'",
+      "examples": [
+        {
+          "local": "مفروض يرد بس",
+          "english": "He should just reply"
+        }
+      ],
+      "variants": [
+        "المفروض"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 169,
+      "local_word": "ممكن",
+      "normalized_form": "ممكن",
+      "transliteration": "mumkin",
+      "part_of_speech": "particle",
+      "english_equivalents": [
+        "can",
+        "may",
+        "possible"
+      ],
+      "meaning_ar": "من الممكن",
+      "contextual_meaning": "للطلب أو الاحتمال",
+      "examples": [
+        {
+          "local": "هل ممكن يدوي",
+          "english": "Is manual possible?"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 170,
+      "local_word": "اتصرف",
+      "normalized_form": "اتصرف",
+      "transliteration": "itssarraf",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to handle it",
+        "to figure it out",
+        "to act on your own"
+      ],
+      "meaning_ar": "تصرّف / دبّر الأمر",
+      "contextual_meaning": "سودانية شائعة: تولّى الأمر بنفسك",
+      "examples": [
+        {
+          "local": "اي اتصرف لازم تكون منطقية",
+          "english": "Yes, handle it — it has to be logical"
+        }
+      ],
+      "variants": [
+        "تتصرف",
+        "اتصرف"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "بمعنى دبّرها بنفسك"
+    },
+    {
+      "id": 171,
+      "local_word": "انسى",
+      "normalized_form": "انسى",
+      "transliteration": "insa",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to forget"
+      ],
+      "meaning_ar": "نسي",
+      "contextual_meaning": "انسى/انساه/انسا",
+      "examples": [
+        {
+          "local": "خلاص انسا ده",
+          "english": "Enough, forget this"
+        }
+      ],
+      "variants": [
+        "انسى",
+        "انساه",
+        "انسا"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 172,
+      "local_word": "اشترى",
+      "normalized_form": "اشترى",
+      "transliteration": "ishtara",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to buy"
+      ],
+      "meaning_ar": "اشترى",
+      "contextual_meaning": "اشتري/اشتريت/تشتري",
+      "examples": [
+        {
+          "local": "بحتاج لشنو بعد اشتري",
+          "english": "What else do I need to buy?"
+        }
+      ],
+      "variants": [
+        "اشتري",
+        "اشتريت",
+        "تشتري"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 173,
+      "local_word": "باع",
+      "normalized_form": "باع",
+      "transliteration": "ba'",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to sell"
+      ],
+      "meaning_ar": "باع",
+      "contextual_meaning": "بيع/يبيع/تبيع",
+      "examples": [
+        {
+          "local": "عاوزك تبيع لي fdea studio",
+          "english": "I want you to sell FDEA Studio for me"
+        }
+      ],
+      "variants": [
+        "بيع",
+        "يبيع",
+        "تبيع"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 174,
+      "local_word": "دفع",
+      "normalized_form": "دفع",
+      "transliteration": "dafa'",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to pay"
+      ],
+      "meaning_ar": "دفع",
+      "contextual_meaning": "ادفع/دفعت/الدفع",
+      "examples": [
+        {
+          "local": "للطالب ده ح ادفعها",
+          "english": "For this student, I'll pay it"
+        }
+      ],
+      "variants": [
+        "ادفع",
+        "دفعت",
+        "الدفع",
+        "لدفع"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 175,
+      "local_word": "صرف",
+      "normalized_form": "صرف",
+      "transliteration": "saraf",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to spend (money)"
+      ],
+      "meaning_ar": "صرف / أنفق",
+      "contextual_meaning": "اصرف/صرفت؛ منها اسم التطبيق الصرفة",
+      "examples": [
+        {
+          "local": "اصرف مصاريفك واضحة، سجل كل صرفة وشوف قروشك مشت وين.",
+          "english": "Spend with your expenses clear: record every expense and see where your money went."
+        }
+      ],
+      "variants": [
+        "اصرف",
+        "صرفت"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 176,
+      "local_word": "جا",
+      "normalized_form": "جا",
+      "transliteration": "ja",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to come"
+      ],
+      "meaning_ar": "جاء",
+      "contextual_meaning": "جاي/الجاية/تجي/نجي/اجي/بجي",
+      "examples": [
+        {
+          "local": "النسخة الجاية م دي",
+          "english": "Not this coming version"
+        }
+      ],
+      "variants": [
+        "جاي",
+        "الجاية",
+        "تجي",
+        "نجي",
+        "اجي",
+        "بجي",
+        "جاني"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "الجاية = القادمة"
+    },
+    {
+      "id": 177,
+      "local_word": "بقى",
+      "normalized_form": "بقى",
+      "transliteration": "baqa",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "to remain",
+        "to become",
+        "to stay"
+      ],
+      "meaning_ar": "بقي / أصبح",
+      "contextual_meaning": "بقت/بقا/ببقا/يبقى",
+      "examples": [
+        {
+          "local": "لا بقت تدعم الصوت الملصقات ابحث",
+          "english": "No, it now supports audio — the stickers, search"
+        }
+      ],
+      "variants": [
+        "بقت",
+        "بقا",
+        "ببقا",
+        "يبقى"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 178,
+      "local_word": "عند",
+      "normalized_form": "عند",
+      "transliteration": "and",
+      "part_of_speech": "preposition",
+      "english_equivalents": [
+        "to have",
+        "at",
+        "with"
+      ],
+      "meaning_ar": "لدى / عند",
+      "contextual_meaning": "للملكية أو المكان: عندي/عندك/عندنا",
+      "examples": [
+        {
+          "local": "لا عندي واحد",
+          "english": "No, I have one"
+        }
+      ],
+      "variants": [
+        "عندي",
+        "عندك",
+        "عندنا",
+        "عندهم",
+        "عنده",
+        "غندك (typo)"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "غندك خطأ كتابي شائع لعندك"
+    },
+    {
+      "id": 179,
+      "local_word": "مع",
+      "normalized_form": "مع",
+      "transliteration": "ma'a",
+      "part_of_speech": "preposition",
+      "english_equivalents": [
+        "with"
+      ],
+      "meaning_ar": "مع",
+      "contextual_meaning": "معي/معاك/معاه/معانا/معاهم",
+      "examples": [
+        {
+          "local": "لا ناقشهعا معاها",
+          "english": "No, discuss it with her"
+        }
+      ],
+      "variants": [
+        "معي",
+        "معاك",
+        "معاه",
+        "معاهو",
+        "معانا",
+        "معاهم",
+        "معهم"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "معاهو سودانية لـ معه"
+    },
+    {
+      "id": 180,
+      "local_word": "ليك",
+      "normalized_form": "ليك",
+      "transliteration": "lik",
+      "part_of_speech": "preposition",
+      "english_equivalents": [
+        "to you",
+        "for you"
+      ],
+      "meaning_ar": "لك / إليك",
+      "contextual_meaning": "ليك/ليكم/ليها/ليهم/لينا",
+      "examples": [
+        {
+          "local": "قدم م عليك",
+          "english": "Present it — never mind you"
+        }
+      ],
+      "variants": [
+        "ليك",
+        "ليكم",
+        "ليها",
+        "ليهم",
+        "لينا"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 181,
+      "local_word": "حق",
+      "normalized_form": "حق",
+      "transliteration": "hagg",
+      "part_of_speech": "particle",
+      "english_equivalents": [
+        "belonging to",
+        "'s (possessive)"
+      ],
+      "meaning_ar": "خاص بـ / ملك لـ",
+      "contextual_meaning": "للملكية: حقي/حقك/حقه/حقتي/حقته",
+      "examples": [
+        {
+          "local": "طيب تمام اي دي حقتي",
+          "english": "Ok fine, yes, this one is mine"
+        }
+      ],
+      "variants": [
+        "حقي",
+        "حقك",
+        "حقه",
+        "حقتي",
+        "حقته",
+        "حقنا"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "أداة ملكية سودانية: النسخة حقتي"
+    },
+    {
+      "id": 182,
+      "local_word": "بتاع",
+      "normalized_form": "بتاع",
+      "transliteration": "bita'",
+      "part_of_speech": "particle",
+      "english_equivalents": [
+        "of",
+        "belonging to",
+        "the one for"
+      ],
+      "meaning_ar": "الخاص بـ",
+      "contextual_meaning": "بتاع/بتاعة/بتاعت: 'بتاع المحاسبة'",
+      "examples": [
+        {
+          "local": "اديني الايميل بتاعك",
+          "english": "Give me your email"
+        }
+      ],
+      "variants": [
+        "بتاعة",
+        "بتاعت",
+        "بتاعك",
+        "بتاعي"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 183,
+      "local_word": "بي",
+      "normalized_form": "بي",
+      "transliteration": "bi",
+      "part_of_speech": "preposition",
+      "english_equivalents": [
+        "with",
+        "by",
+        "in"
+      ],
+      "meaning_ar": "بـ / بواسطة",
+      "contextual_meaning": "بي/بيه/بيها/فيهو: 'مشت بيه'",
+      "examples": [
+        {
+          "local": "جرب بيه فيديو اول شي",
+          "english": "Try a video with it first"
+        }
+      ],
+      "variants": [
+        "بيه",
+        "بيها",
+        "فيهو",
+        "بيهو",
+        "بيهم"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "فيهو = فيه"
+    },
+    {
+      "id": 184,
+      "local_word": "جوه",
+      "normalized_form": "جوه",
+      "transliteration": "juwa",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "inside",
+        "in it"
+      ],
+      "meaning_ar": "داخل / بداخله",
+      "contextual_meaning": "جوه/جواه/جوته",
+      "examples": [
+        {
+          "local": "لا افضل خته جواه عادي هل مكلف ؟",
+          "english": "No, I prefer to put it inside it, fine — is it costly?"
+        }
+      ],
+      "variants": [
+        "جواه",
+        "جوته",
+        "جوا"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 185,
+      "local_word": "بره",
+      "normalized_form": "بره",
+      "transliteration": "barra",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "outside",
+        "out"
+      ],
+      "meaning_ar": "خارج",
+      "contextual_meaning": "بره/برا",
+      "examples": [
+        {
+          "local": "م مشكلة خليها المتفرقة انت مشغل جوة شنو م فاهم انت جوة النظام ولا بتتحكم به من برا النظام عشان تشغل qume",
+          "english": "No problem, leave the scattered ones — what are you running inside? I don't get it, are you inside the system or controlling it from outside the system to run QEMU?"
+        }
+      ],
+      "variants": [
+        "برا",
+        "برة"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 186,
+      "local_word": "قدام",
+      "normalized_form": "قدام",
+      "transliteration": "guddam",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "in front",
+        "forward",
+        "ahead"
+      ],
+      "meaning_ar": "أمام",
+      "contextual_meaning": "قدام/لقدام",
+      "examples": [
+        {
+          "local": "هل ممكن اغيرها لقدام",
+          "english": "Can I change it later?"
+        }
+      ],
+      "variants": [
+        "لقدام"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 187,
+      "local_word": "كلو",
+      "normalized_form": "كلو",
+      "transliteration": "kullu",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "all of it",
+        "everything"
+      ],
+      "meaning_ar": "كلّه",
+      "contextual_meaning": "كلو/كله/كلها",
+      "examples": [
+        {
+          "local": "مافي فرق كله",
+          "english": "No difference, it's all the same"
+        }
+      ],
+      "variants": [
+        "كله",
+        "كلها",
+        "كلهم"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 188,
+      "local_word": "كده",
+      "normalized_form": "كده",
+      "transliteration": "kida",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "like this",
+        "this way",
+        "so"
+      ],
+      "meaning_ar": "هكذا",
+      "contextual_meaning": "كده/كدا/كذا/وكدا",
+      "examples": [
+        {
+          "local": "انت جرب كده",
+          "english": "You try like this"
+        }
+      ],
+      "variants": [
+        "كدا",
+        "كذا",
+        "وكدا",
+        "وكده"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 189,
+      "local_word": "تاني",
+      "normalized_form": "تاني",
+      "transliteration": "tani",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "again",
+        "second",
+        "another"
+      ],
+      "meaning_ar": "مرة أخرى / ثانٍ",
+      "contextual_meaning": "تاني/التاني/تانية: 'م ترسل لي zip تاني'",
+      "examples": [
+        {
+          "local": "اديني كود تاني",
+          "english": "Give me another code"
+        }
+      ],
+      "variants": [
+        "التاني",
+        "تانية",
+        "التانية"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 190,
+      "local_word": "يلا",
+      "normalized_form": "يلا",
+      "transliteration": "yalla",
+      "part_of_speech": "interjection",
+      "english_equivalents": [
+        "let's go",
+        "come on"
+      ],
+      "meaning_ar": "هيّا",
+      "contextual_meaning": "للحث على البدء",
+      "examples": [
+        {
+          "local": "يلا انجز لهم عندهم المناقشة يوم الاثنين إن شاءالله ٣٠",
+          "english": "Go, finish it for them — they have the discussion on Monday, God willing, the 30th"
+        }
+      ],
+      "variants": [
+        "يالا"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 191,
+      "local_word": "يعني",
+      "normalized_form": "يعني",
+      "transliteration": "ya'ni",
+      "part_of_speech": "particle",
+      "english_equivalents": [
+        "I mean",
+        "that is",
+        "so"
+      ],
+      "meaning_ar": "أي / يعني",
+      "contextual_meaning": "للتوضيح أو التصحيح",
+      "examples": [
+        {
+          "local": "يعني كم توكن",
+          "english": "How many tokens, I mean?"
+        }
+      ],
+      "variants": [
+        "ويعني"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 192,
+      "local_word": "اصلا",
+      "normalized_form": "اصلا",
+      "transliteration": "aslan",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "originally",
+        "actually",
+        "anyway"
+      ],
+      "meaning_ar": "في الأصل / أصلاً",
+      "contextual_meaning": "للتأسيس أو التعليل",
+      "examples": [
+        {
+          "local": "الدخول بقوقل نجح اصلا",
+          "english": "Google sign-in actually worked"
+        }
+      ],
+      "variants": [
+        "أصلا",
+        "أصلو"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 193,
+      "local_word": "فعلا",
+      "normalized_form": "فعلا",
+      "transliteration": "fi'lan",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "really",
+        "actually",
+        "indeed"
+      ],
+      "meaning_ar": "حقاً / فعلاً",
+      "contextual_meaning": "للتأكيد",
+      "examples": [
+        {
+          "local": "ويكون فعلا زيه",
+          "english": "And let it really be like it"
+        }
+      ],
+      "variants": [
+        "فعلاً",
+        "فعليا"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 194,
+      "local_word": "صراحة",
+      "normalized_form": "صراحة",
+      "transliteration": "saraha",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "honestly",
+        "frankly"
+      ],
+      "meaning_ar": "بصراحة",
+      "contextual_meaning": "للمصارحة",
+      "examples": [
+        {
+          "local": "مافي افضل صراحة منك",
+          "english": "Honestly, there's nothing better than you"
+        }
+      ],
+      "variants": [
+        "بصراحة",
+        "صريح"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 195,
+      "local_word": "المهم",
+      "normalized_form": "المهم",
+      "transliteration": "al-muhimm",
+      "part_of_speech": "particle",
+      "english_equivalents": [
+        "anyway",
+        "the point is",
+        "importantly"
+      ],
+      "meaning_ar": "المهم في الأمر",
+      "contextual_meaning": "للانتقال إلى جوهر الكلام",
+      "examples": [
+        {
+          "local": "المهم تصلني الردود",
+          "english": "The important thing is the replies reach me"
+        }
+      ],
+      "variants": [
+        "مهم"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 196,
+      "local_word": "مالك",
+      "normalized_form": "مالك",
+      "transliteration": "malak",
+      "part_of_speech": "interjection",
+      "english_equivalents": [
+        "what's wrong with you?",
+        "why?"
+      ],
+      "meaning_ar": "ما لك؟ / لماذا؟",
+      "contextual_meaning": "للاستفهام عن سبب التصرف",
+      "examples": [
+        {
+          "local": "انت م تنشر مية مرة لكن م تنشر حاجة الا بموافقتي وانت ليه م بتحفظ الجلسات ممكن كل مرة اقوليك سجل مالك انت كده",
+          "english": "You don't post a hundred times, but you don't post anything without my approval — and why don't you save the sessions? ... what's with you?"
+        }
+      ],
+      "variants": [
+        "مالو"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 197,
+      "local_word": "دقايق",
+      "normalized_form": "دقايق",
+      "transliteration": "dagayig",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "minutes"
+      ],
+      "meaning_ar": "دقائق",
+      "contextual_meaning": "جمع دقيقة باللهجة",
+      "examples": [
+        {
+          "local": "الشرح خليه ٣ دقايق",
+          "english": "Keep the explanation 3 minutes"
+        }
+      ],
+      "variants": [
+        "دقيقة",
+        "دقائق"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 198,
+      "local_word": "ثواني",
+      "normalized_form": "ثواني",
+      "transliteration": "thawani",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "seconds"
+      ],
+      "meaning_ar": "ثوانٍ",
+      "contextual_meaning": "جمع ثانية",
+      "examples": [
+        {
+          "local": "اعمل فيديو صغير ٨ ثواني",
+          "english": "Make a small 8-second video"
+        }
+      ],
+      "variants": [
+        "ثانية",
+        "ثوان"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 199,
+      "local_word": "بـ",
+      "normalized_form": "ب",
+      "transliteration": "bi- (prefix)",
+      "part_of_speech": "particle",
+      "english_equivalents": [
+        "present/habitual verb prefix"
+      ],
+      "meaning_ar": "بادئة المضارع",
+      "contextual_meaning": "تسبق الفعل المضارع للحاضر: بشتغل/بتعمل/بقول/بيكون",
+      "examples": [
+        {
+          "local": "كيف بتعمل كده",
+          "english": "How do you do that?"
+        }
+      ],
+      "variants": [
+        "بشتغل",
+        "بتعمل",
+        "بقول",
+        "بيكون",
+        "بقدر",
+        "بيقدر"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "ظاهرة نحوية عامية"
+    },
+    {
+      "id": 200,
+      "local_word": "حـ",
+      "normalized_form": "ح",
+      "transliteration": "ha- (prefix)",
+      "part_of_speech": "particle",
+      "english_equivalents": [
+        "future verb prefix"
+      ],
+      "meaning_ar": "سوف / سين",
+      "contextual_meaning": "للمستقبل: حتكون/حتلقى/حتدخل/حيكون",
+      "examples": [
+        {
+          "local": "م حيكون تقيل",
+          "english": "It won't be heavy"
+        }
+      ],
+      "variants": [
+        "حتكون",
+        "حتلقى",
+        "حتدخل",
+        "حيكون",
+        "حتعمل",
+        "حتشتغل"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "ظاهرة نحوية عامية"
+    },
+    {
+      "id": 201,
+      "local_word": "الدسدسة والغتغتة",
+      "normalized_form": "الدسدسة والغتغتة",
+      "transliteration": "ad-dasdasa wal-ghatghata",
+      "part_of_speech": "idiom",
+      "english_equivalents": [
+        "snooping and whispering around",
+        "sneaky business"
+      ],
+      "meaning_ar": "التطفل والتلاعب في الخفاء",
+      "contextual_meaning": "من إعلان تطبيق الخصوصية: 'لجماعة الدسدسة والغتغتة'",
+      "examples": [
+        {
+          "local": "اعملها لي موشن جرافيك فيديو قريب جاي تطبيق لجماعة الدسدسة والغتغتة ومحبي الخصوصية الهاربين من اللوم 😅 تطبيق قطع تواصل من النوع العنيف",
+          "english": "Make me a motion graphics video — an app is coming soon for the snooping-and-whispering crowd"
+        }
+      ],
+      "variants": [
+        "الدسدسة",
+        "الغتغتة"
+      ],
+      "register": "informal",
+      "confidence": 0.95,
+      "notes": "تعبير اصطلاحي سوداني للتطفل والدس"
+    },
+    {
+      "id": 202,
+      "local_word": "وصلت وين",
+      "normalized_form": "وصلت وين",
+      "transliteration": "wissilta wen",
+      "part_of_speech": "phrase",
+      "english_equivalents": [
+        "where have you reached?",
+        "how far did you get?"
+      ],
+      "meaning_ar": "إلى أين وصلت؟",
+      "contextual_meaning": "سؤاله المعتاد عن تقدم مهمة طويلة",
+      "examples": [
+        {
+          "local": "اها وصلت وين حصل تطابق ولا لسا",
+          "english": "So where did you get to — did a match happen or not yet?"
+        }
+      ],
+      "variants": [
+        "وصلتو وين"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "عبارة يومية متكررة في محادثاته"
+    },
+    {
+      "id": 203,
+      "local_word": "حصل شنو",
+      "normalized_form": "حصل شنو",
+      "transliteration": "hasal shinu",
+      "part_of_speech": "phrase",
+      "english_equivalents": [
+        "what happened?"
+      ],
+      "meaning_ar": "ماذا حدث؟",
+      "contextual_meaning": "لسؤاله عن المستجدات أو نتيجة تنفيذ",
+      "examples": [
+        {
+          "local": "اها حصل شنو",
+          "english": "So what happened?"
+        }
+      ],
+      "variants": [
+        "حصل ايه"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 204,
+      "local_word": "وريني اسكرين",
+      "normalized_form": "وريني اسكرين",
+      "transliteration": "warrini iskrin",
+      "part_of_speech": "phrase",
+      "english_equivalents": [
+        "show me a screenshot"
+      ],
+      "meaning_ar": "أرني لقطة شاشة",
+      "contextual_meaning": "طلبه المتكرر لدليل بصري على النتيجة",
+      "examples": [
+        {
+          "local": "و وريني اسكرين",
+          "english": "And show me a screenshot"
+        }
+      ],
+      "variants": [
+        "وريه",
+        "وريهم",
+        "ووريني"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "وريني = أرِني"
+    },
+    {
+      "id": 205,
+      "local_word": "اتكلم معي سوداني",
+      "normalized_form": "اتكلم سوداني",
+      "transliteration": "itkallim sudani",
+      "part_of_speech": "phrase",
+      "english_equivalents": [
+        "talk to me in Sudanese dialect"
+      ],
+      "meaning_ar": "تحدث معي باللهجة السودانية",
+      "contextual_meaning": "طلبه الصريح للرد باللهجة: 'عشان افهمك'",
+      "examples": [
+        {
+          "local": "يا زول خلاص خير تمام، بعدين اتكلم معي سوداني عشان افهمك. 100 100، شكرا ليك.",
+          "english": "Hey man, that's it, fine, ok — and talk to me in Sudanese so I understand you. Perfect, thanks."
+        }
+      ],
+      "variants": [
+        "بالسوداني",
+        "بلهجة سودانية"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "حدّد أنه يفهم الردود بالسوداني أفضل"
+    },
+    {
+      "id": 206,
+      "local_word": "اوكي",
+      "normalized_form": "اوكي",
+      "transliteration": "okay",
+      "part_of_speech": "interjection",
+      "english_equivalents": [
+        "okay",
+        "ok"
+      ],
+      "meaning_ar": "حسناً",
+      "contextual_meaning": "دخيلة إنجليزية للموافقة",
+      "examples": [
+        {
+          "local": "الاحصائيه اي اوكي",
+          "english": "The statistics, yes, ok"
+        }
+      ],
+      "variants": [
+        "اوكيل",
+        "ok"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": ""
+    },
+    {
+      "id": 207,
+      "local_word": "الخ",
+      "normalized_form": "الخ",
+      "transliteration": "ilakh",
+      "part_of_speech": "abbreviation",
+      "english_equivalents": [
+        "etc.",
+        "and so on"
+      ],
+      "meaning_ar": "إلخ / إلى آخره",
+      "contextual_meaning": "لإنهاء تعداد",
+      "examples": [
+        {
+          "local": "احذف الهاشتاق ايضا ريفيوهات ..الخ",
+          "english": "Also delete the hashtags, reviews, etc."
+        }
+      ],
+      "variants": [
+        "إلخ"
+      ],
+      "register": "neutral",
+      "confidence": 1.0,
+      "notes": "اختصار إلى آخره"
+    },
+    {
+      "id": 208,
+      "local_word": "هل",
+      "normalized_form": "هل",
+      "transliteration": "hal",
+      "part_of_speech": "particle",
+      "english_equivalents": [
+        "Did",
+        "Is",
+        "Do"
+      ],
+      "meaning_ar": "هل",
+      "contextual_meaning": "أداة استفهام للسؤال بنعم/لا؛ يستخدمها أحياناً بدل صيغ الاستفهام العامية",
+      "examples": [
+        {
+          "local": "هل ثبت فايرفوكس؟",
+          "english": "Did you install Firefox?"
+        },
+        {
+          "local": "هل شاغال المحاكي",
+          "english": "Is the emulator running?"
+        }
+      ],
+      "variants": [],
+      "register": "neutral",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. صيغة فصيحة يستخدمها في كلامه."
+    },
+    {
+      "id": 209,
+      "local_word": "مافي شي",
+      "normalized_form": "مافي شي",
+      "transliteration": "maafi shi",
+      "part_of_speech": "phrase",
+      "english_equivalents": [
+        "Nothing",
+        "There is nothing"
+      ],
+      "meaning_ar": "لا شيء",
+      "contextual_meaning": "تعبير نفي عام: لا شيء إطلاقاً",
+      "examples": [
+        {
+          "local": "مافي شي مستحيل",
+          "english": "Nothing is impossible"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم."
+    },
+    {
+      "id": 210,
+      "local_word": "لا",
+      "normalized_form": "لا",
+      "transliteration": "laa",
+      "part_of_speech": "negation",
+      "english_equivalents": [
+        "No",
+        "Not",
+        "Don't"
+      ],
+      "meaning_ar": "لا",
+      "contextual_meaning": "أداة نفي ورفض؛ وتتكرر «لا لا» للتأكيد",
+      "examples": [
+        {
+          "local": "لا لا انساه",
+          "english": "No, no, forget it"
+        },
+        {
+          "local": "لا م تبني",
+          "english": "No, don't build"
+        },
+        {
+          "local": "لا خلتص وقفها",
+          "english": "No, enough, stop it"
+        }
+      ],
+      "variants": [
+        "لا لا"
+      ],
+      "register": "neutral",
+      "confidence": 1.0,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 211,
+      "local_word": "انا",
+      "normalized_form": "انا",
+      "transliteration": "ana",
+      "part_of_speech": "pronoun",
+      "english_equivalents": [
+        "I"
+      ],
+      "meaning_ar": "أنا",
+      "contextual_meaning": "ضمير المتكلم",
+      "examples": [
+        {
+          "local": "انا بس عايز الغنية",
+          "english": "I just want the song"
+        },
+        {
+          "local": "انا براجع",
+          "english": "I review [it myself]"
+        }
+      ],
+      "variants": [],
+      "register": "neutral",
+      "confidence": 1.0,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 212,
+      "local_word": "براك",
+      "normalized_form": "براك",
+      "transliteration": "baraak",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "By yourself",
+        "On your own",
+        "Alone"
+      ],
+      "meaning_ar": "وحدك / بنفسك",
+      "contextual_meaning": "«وحدك»؛ تُستخدم للتأكيد أن الفعل تم منفرداً دون مساعدة",
+      "examples": [
+        {
+          "local": "انت كده براك بتتقله",
+          "english": "You, on your own like this, are making it heavy"
+        }
+      ],
+      "variants": [
+        "براه",
+        "براها"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم."
+    },
+    {
+      "id": 213,
+      "local_word": "براه",
+      "normalized_form": "براه",
+      "transliteration": "baraah",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "By itself",
+        "Separately",
+        "On its own"
+      ],
+      "meaning_ar": "وحده / منفرداً",
+      "contextual_meaning": "«وحده» أو «كل واحد على حدة»؛ تُستخدم للفصل بين الأشياء وللاستقلال",
+      "examples": [
+        {
+          "local": "اعطني كل ملف براه",
+          "english": "Give me each file separately"
+        },
+        {
+          "local": "وكل مرة اعطيه امر يسالني مفروض يحفظ براه اتوماتيك",
+          "english": "Every time I give him an order he asks me; he should save it by himself automatically"
+        }
+      ],
+      "variants": [
+        "براك"
+      ],
+      "register": "informal",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم."
+    },
+    {
+      "id": 214,
+      "local_word": "معاي",
+      "normalized_form": "معاي",
+      "transliteration": "ma'aay",
+      "part_of_speech": "preposition",
+      "english_equivalents": [
+        "With me",
+        "For me"
+      ],
+      "meaning_ar": "معي",
+      "contextual_meaning": "«معي»؛ تُستخدم كثيراً عند الشكوى من عدم عمل شيء عنده",
+      "examples": [
+        {
+          "local": "ملف الword م قاعد يفتح معاي",
+          "english": "The Word file doesn't open for me"
+        },
+        {
+          "local": "الصور م قاعدة تظهر معاي هنا في واتساب",
+          "english": "The pictures don't show up for me here on WhatsApp"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم."
+    },
+    {
+      "id": 215,
+      "local_word": "لي",
+      "normalized_form": "لي",
+      "transliteration": "lii",
+      "part_of_speech": "preposition",
+      "english_equivalents": [
+        "To me",
+        "For me"
+      ],
+      "meaning_ar": "لي",
+      "contextual_meaning": "«لي»؛ لام الجر + ياء المتكلم؛ تُلحق بفعل الأمر غالباً",
+      "examples": [
+        {
+          "local": "رسل لي الword خلي الpdf",
+          "english": "Send me the Word, leave the PDF"
+        },
+        {
+          "local": "اديني اسكرين شوت",
+          "english": "Give me a screenshot"
+        }
+      ],
+      "variants": [
+        "ليها"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم."
+    },
+    {
+      "id": 216,
+      "local_word": "م داير",
+      "normalized_form": "م داير",
+      "transliteration": "ma daayir",
+      "part_of_speech": "phrase",
+      "english_equivalents": [
+        "Don't want",
+        "Do not want"
+      ],
+      "meaning_ar": "لا أريد",
+      "contextual_meaning": "نفي الإرادة: «لا أريد»",
+      "examples": [
+        {
+          "local": "م داير حاجة دايرة مفاتيح، داير اي شي مجان للابد",
+          "english": "I don't want anything that needs keys; I want everything free forever"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم."
+    },
+    {
+      "id": 217,
+      "local_word": "ما عايز",
+      "normalized_form": "ما عايز",
+      "transliteration": "maa aayiz",
+      "part_of_speech": "phrase",
+      "english_equivalents": [
+        "Don't want",
+        "Do not want"
+      ],
+      "meaning_ar": "لا أريد",
+      "contextual_meaning": "نفي الإرادة بصيغة «ما»",
+      "examples": [
+        {
+          "local": "ما عايز انتقل للرسمي",
+          "english": "I don't want to move to the official one"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم."
+    },
+    {
+      "id": 218,
+      "local_word": "وريني",
+      "normalized_form": "وريني",
+      "transliteration": "warrini",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Show me"
+      ],
+      "meaning_ar": "أرني",
+      "contextual_meaning": "«أرني»؛ أمر بمعنى «اعرض لي»",
+      "examples": [
+        {
+          "local": "وريني اول باول",
+          "english": "Show me step by step"
+        },
+        {
+          "local": "اقرأ المستودع ده ووريني شنو الموجود عندهم وناقص في puter-agent",
+          "english": "Read this repo and show me what they have and what is missing in Puter Agent"
+        },
+        {
+          "local": "عايزك توريني الجديد",
+          "english": "I want you to show me what's new"
+        }
+      ],
+      "variants": [
+        "ورّيني",
+        "وربني",
+        "بوري"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم."
+    },
+    {
+      "id": 219,
+      "local_word": "بوري",
+      "normalized_form": "بوري",
+      "transliteration": "boori",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "I show"
+      ],
+      "meaning_ar": "أُري",
+      "contextual_meaning": "«أُري»؛ صيغة المتكلم من «ورّى» (أرى)",
+      "examples": [
+        {
+          "local": "م تعدل الملف انا بوري فيك في رده فقط",
+          "english": "Don't edit the file, I'm just showing you his reply"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 0.8,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم."
+    },
+    {
+      "id": 220,
+      "local_word": "اعطني",
+      "normalized_form": "اعطني",
+      "transliteration": "a'tini",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Give me"
+      ],
+      "meaning_ar": "أعطني",
+      "contextual_meaning": "«أعطني» بالصيغة الفصيحة؛ يستخدمها بالتناوب مع «اديني» العامية",
+      "examples": [
+        {
+          "local": "اعطني كل ملف براه",
+          "english": "Give me each file separately"
+        },
+        {
+          "local": "اعطني pdf",
+          "english": "Give me a PDF"
+        },
+        {
+          "local": "اعطني الكود لتيرمكس اندرويد",
+          "english": "Give me the code for Android Termux"
+        }
+      ],
+      "variants": [
+        "اعطيه"
+      ],
+      "register": "neutral",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. صيغة فصيحة يستخدمها في كلامه."
+    },
+    {
+      "id": 221,
+      "local_word": "ثبّت",
+      "normalized_form": "ثبت",
+      "transliteration": "thabbit",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Install"
+      ],
+      "meaning_ar": "ثبّت",
+      "contextual_meaning": "«ثبّت»؛ تثبيت برنامج",
+      "examples": [
+        {
+          "local": "ثبت فقط word و اكسل",
+          "english": "Install only Word and Excel"
+        },
+        {
+          "local": "ثبته في qemu",
+          "english": "Install it in QEMU"
+        },
+        {
+          "local": "ثبّتها دلوقتي",
+          "english": "Install it now"
+        }
+      ],
+      "variants": [],
+      "register": "neutral",
+      "confidence": 1.0,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 222,
+      "local_word": "فتش",
+      "normalized_form": "فتش",
+      "transliteration": "fattish",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Search",
+        "Look for"
+      ],
+      "meaning_ar": "فتّش / ابحث",
+      "contextual_meaning": "«ابحث»؛ التفتيش عن شيء",
+      "examples": [
+        {
+          "local": "فتش نسخة تشتغل معاه",
+          "english": "Search for a version that works with it"
+        },
+        {
+          "local": "فتش ل spss 16",
+          "english": "Search for SPSS 16"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم."
+    },
+    {
+      "id": 223,
+      "local_word": "واصل",
+      "normalized_form": "واصل",
+      "transliteration": "waasil",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Continue",
+        "Go on"
+      ],
+      "meaning_ar": "واصل",
+      "contextual_meaning": "«واصل»؛ الاستمرار في العمل",
+      "examples": [
+        {
+          "local": "واصل التثبيت",
+          "english": "Continue the installation"
+        },
+        {
+          "local": "منتظرك واصل لا تتوقف",
+          "english": "I'm waiting for you, continue, don't stop"
+        },
+        {
+          "local": "واصل وارفع اول باول و وثق",
+          "english": "Continue and upload step by step and document"
+        }
+      ],
+      "variants": [],
+      "register": "neutral",
+      "confidence": 1.0,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 224,
+      "local_word": "اعمل",
+      "normalized_form": "اعمل",
+      "transliteration": "a'mal",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Do",
+        "Make"
+      ],
+      "meaning_ar": "اعمل",
+      "contextual_meaning": "«افعل»؛ فعل عام للقيام بأي عمل",
+      "examples": [
+        {
+          "local": "اعمل كل النواقص",
+          "english": "Do all the missing items"
+        },
+        {
+          "local": "اعمل لي حساب subq مع temp mail",
+          "english": "Make me a SubQ account with temp mail"
+        },
+        {
+          "local": "اعمل ديل عدا القلت ليك انساهم",
+          "english": "Do these, except the ones I told you to forget"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم."
+    },
+    {
+      "id": 225,
+      "local_word": "حصل",
+      "normalized_form": "حصل",
+      "transliteration": "hasal",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Happened",
+        "Occurred"
+      ],
+      "meaning_ar": "حصل",
+      "contextual_meaning": "«حدث»؛ يُستخدم في السؤال «حصل شنو» أي «ماذا حدث»",
+      "examples": [
+        {
+          "local": "حصل شنو",
+          "english": "What happened?"
+        },
+        {
+          "local": "حصل شنو في word craft",
+          "english": "What happened with WordCraft?"
+        },
+        {
+          "local": "ورّيني حصل إيه بالاسكرين",
+          "english": "Show me what happened with the screenshot"
+        }
+      ],
+      "variants": [],
+      "register": "neutral",
+      "confidence": 1.0,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 226,
+      "local_word": "ابحث",
+      "normalized_form": "ابحث",
+      "transliteration": "abhat",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Search"
+      ],
+      "meaning_ar": "ابحث",
+      "contextual_meaning": "«ابحث»",
+      "examples": [
+        {
+          "local": "ابحث في الانترنت عن حل",
+          "english": "Search the internet for a solution"
+        },
+        {
+          "local": "ابحث عن اغنية الفنان فلان",
+          "english": "Search for the song of artist so-and-so"
+        },
+        {
+          "local": "ابحث كيف بتتعمل وطبقها",
+          "english": "Search how it is done and apply it"
+        }
+      ],
+      "variants": [],
+      "register": "neutral",
+      "confidence": 1.0,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 227,
+      "local_word": "نضف",
+      "normalized_form": "نضف",
+      "transliteration": "naddif",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Clean"
+      ],
+      "meaning_ar": "نظّف",
+      "contextual_meaning": "«نظّف»",
+      "examples": [
+        {
+          "local": "اقصد نضف القرص المحلي حقك",
+          "english": "I mean clean your local disk"
+        },
+        {
+          "local": "نضفي الرام واقفل البرامح الفاتح",
+          "english": "Clean the RAM and close the open programs"
+        }
+      ],
+      "variants": [
+        "نضفي"
+      ],
+      "register": "informal",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم."
+    },
+    {
+      "id": 228,
+      "local_word": "وثق",
+      "normalized_form": "وثق",
+      "transliteration": "waththig",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Document",
+        "Record"
+      ],
+      "meaning_ar": "وثّق",
+      "contextual_meaning": "«وثّق»؛ توثيق العمل المنجز",
+      "examples": [
+        {
+          "local": "وارفع اول باول و وثق",
+          "english": "Upload step by step and document"
+        },
+        {
+          "local": "وثق فيه مجهودك والشغل العملتو",
+          "english": "Document your effort in it and the work you did"
+        }
+      ],
+      "variants": [],
+      "register": "neutral",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 229,
+      "local_word": "حاول",
+      "normalized_form": "حاول",
+      "transliteration": "haawil",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Try",
+        "Attempt"
+      ],
+      "meaning_ar": "حاول",
+      "contextual_meaning": "«حاول»",
+      "examples": [
+        {
+          "local": "حاول حل كل المشاكل البتقدر عليها",
+          "english": "Try to solve all the problems you can"
+        },
+        {
+          "local": "حاول مرة اخرى",
+          "english": "Try again"
+        },
+        {
+          "local": "طيب حاول",
+          "english": "OK, try"
+        }
+      ],
+      "variants": [],
+      "register": "neutral",
+      "confidence": 1.0,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 230,
+      "local_word": "سلّم",
+      "normalized_form": "سلم",
+      "transliteration": "sallim",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Hand over",
+        "Entrust"
+      ],
+      "meaning_ar": "سلّم",
+      "contextual_meaning": "«سلّم»؛ تسليم المهمة أو القيادة لشخص آخر",
+      "examples": [
+        {
+          "local": "سلمتك الراية عايز انوم",
+          "english": "I hand you the banner, I want to sleep"
+        }
+      ],
+      "variants": [],
+      "register": "neutral",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 231,
+      "local_word": "نام",
+      "normalized_form": "نام",
+      "transliteration": "naam",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Sleep"
+      ],
+      "meaning_ar": "نام",
+      "contextual_meaning": "«نام»؛ «عايز انوم» = أريد أن أنام",
+      "examples": [
+        {
+          "local": "سلمتك الراية عايز انوم",
+          "english": "I hand you the banner, I want to sleep"
+        }
+      ],
+      "variants": [
+        "انوم"
+      ],
+      "register": "neutral",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 232,
+      "local_word": "استلم",
+      "normalized_form": "استلم",
+      "transliteration": "istalam",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Receive"
+      ],
+      "meaning_ar": "استلم",
+      "contextual_meaning": "«استلم»؛ تلقّي شيء",
+      "examples": [
+        {
+          "local": "مفروض اعرف انو مهمتي الجديدة تم استلامها",
+          "english": "I should know that my new task was received"
+        }
+      ],
+      "variants": [],
+      "register": "neutral",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 233,
+      "local_word": "ضغط",
+      "normalized_form": "ضغط",
+      "transliteration": "daghat",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Press",
+        "Click"
+      ],
+      "meaning_ar": "اضغط",
+      "contextual_meaning": "«اضغط»؛ الضغط على زر",
+      "examples": [
+        {
+          "local": "لمن اضغط م يظهر لي اني ضغطت",
+          "english": "When I press, it doesn't show me that I pressed"
+        }
+      ],
+      "variants": [
+        "اضغط"
+      ],
+      "register": "neutral",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 234,
+      "local_word": "يظهر",
+      "normalized_form": "يظهر",
+      "transliteration": "yazhar",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Appear",
+        "Show"
+      ],
+      "meaning_ar": "يظهر",
+      "contextual_meaning": "«يظهر»",
+      "examples": [
+        {
+          "local": "لمن اضغط م يظهر لي اني ضغطت",
+          "english": "When I press, it doesn't show me that I pressed"
+        }
+      ],
+      "variants": [],
+      "register": "neutral",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 235,
+      "local_word": "بتقدر",
+      "normalized_form": "بتقدر",
+      "transliteration": "bitgdar",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "You can",
+        "You are able to"
+      ],
+      "meaning_ar": "تقدر",
+      "contextual_meaning": "«تقدر»؛ الاستطاعة؛ «البتقدر عليها» = التي تستطيعها",
+      "examples": [
+        {
+          "local": "حاول حل كل المشاكل البتقدر عليها",
+          "english": "Try to solve all the problems you can"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم."
+    },
+    {
+      "id": 236,
+      "local_word": "طوّر",
+      "normalized_form": "طور",
+      "transliteration": "tawwir",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Develop",
+        "Improve"
+      ],
+      "meaning_ar": "طوّر",
+      "contextual_meaning": "«طوّر»",
+      "examples": [
+        {
+          "local": "رايك شنو فيه عايز اطوره اكتر",
+          "english": "What do you think of it? I want to develop it more"
+        }
+      ],
+      "variants": [
+        "اطوره"
+      ],
+      "register": "neutral",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 237,
+      "local_word": "جلب",
+      "normalized_form": "جلب",
+      "transliteration": "jalab",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Fetch",
+        "Bring"
+      ],
+      "meaning_ar": "جلب",
+      "contextual_meaning": "«جلب»",
+      "examples": [
+        {
+          "local": "اعمل login و جلب الكوكيز عبر request",
+          "english": "Do a login and fetch the cookies via request"
+        }
+      ],
+      "variants": [],
+      "register": "neutral",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 238,
+      "local_word": "طبّق",
+      "normalized_form": "طبق",
+      "transliteration": "tabbig",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Apply"
+      ],
+      "meaning_ar": "طبّق",
+      "contextual_meaning": "«طبّق»",
+      "examples": [
+        {
+          "local": "ابحث كيف بتتعمل وطبقها",
+          "english": "Search how it is done and apply it"
+        }
+      ],
+      "variants": [],
+      "register": "neutral",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 239,
+      "local_word": "اتعمل",
+      "normalized_form": "اتعمل",
+      "transliteration": "at'amal",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Be done",
+        "Be made"
+      ],
+      "meaning_ar": "تم عمله",
+      "contextual_meaning": "صيغة المبني للمجهول: «بتتعمل» = تُعمل",
+      "examples": [
+        {
+          "local": "ابحث كيف بتتعمل وطبقها",
+          "english": "Search how it is done and apply it"
+        }
+      ],
+      "variants": [
+        "بتتعمل"
+      ],
+      "register": "informal",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم."
+    },
+    {
+      "id": 240,
+      "local_word": "معمول",
+      "normalized_form": "معمول",
+      "transliteration": "ma'mool",
+      "part_of_speech": "adjective",
+      "english_equivalents": [
+        "Made",
+        "Done"
+      ],
+      "meaning_ar": "معمول",
+      "contextual_meaning": "اسم مفعول: «معمول» = مصنوع أو منفذ",
+      "examples": [
+        {
+          "local": "ابحث عن برنامج زي shareit يكون معمول بflutter يكون مفتوح المصدر",
+          "english": "Search for a program like ShareIt made with Flutter that is open source"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع المصرية أيضاً."
+    },
+    {
+      "id": 241,
+      "local_word": "نجح",
+      "normalized_form": "نجح",
+      "transliteration": "najah",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Succeed"
+      ],
+      "meaning_ar": "نجح",
+      "contextual_meaning": "«نجح»",
+      "examples": [
+        {
+          "local": "المهم ينجح التنزيل للملف",
+          "english": "What matters is that the file download succeeds"
+        },
+        {
+          "local": "وخلي يحاول لحدي م ينجح",
+          "english": "And let him keep trying until he succeeds"
+        }
+      ],
+      "variants": [
+        "ينجح"
+      ],
+      "register": "neutral",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 242,
+      "local_word": "فشل",
+      "normalized_form": "فشل",
+      "transliteration": "fashal",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Fail"
+      ],
+      "meaning_ar": "فشل",
+      "contextual_meaning": "«فشل»",
+      "examples": [
+        {
+          "local": "التثبيت بيفشل في إعداد QEMU ده",
+          "english": "The installation fails in this QEMU setup"
+        }
+      ],
+      "variants": [
+        "بيفشل"
+      ],
+      "register": "neutral",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 243,
+      "local_word": "مستني",
+      "normalized_form": "مستني",
+      "transliteration": "mistanii",
+      "part_of_speech": "adjective",
+      "english_equivalents": [
+        "Waiting"
+      ],
+      "meaning_ar": "منتظر",
+      "contextual_meaning": "«منتظر»؛ صيغة اسم الفاعل من «استنى»",
+      "examples": [
+        {
+          "local": "مستني الرد",
+          "english": "Waiting for the reply"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع المصرية أيضاً."
+    },
+    {
+      "id": 244,
+      "local_word": "راجي",
+      "normalized_form": "راجي",
+      "transliteration": "raaji",
+      "part_of_speech": "adjective",
+      "english_equivalents": [
+        "Waiting",
+        "Expecting"
+      ],
+      "meaning_ar": "منتظر / راجٍ",
+      "contextual_meaning": "«منتظر»؛ الصيغة السودانية للانتظار؛ «راجيني» = منتظرني",
+      "examples": [
+        {
+          "local": "يعني م القاك متوقف راجيني لاذن",
+          "english": "I mean, I don't want to find you stopped waiting for my permission"
+        }
+      ],
+      "variants": [
+        "راجيني"
+      ],
+      "register": "informal",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم."
+    },
+    {
+      "id": 245,
+      "local_word": "ادمج",
+      "normalized_form": "ادمج",
+      "transliteration": "admij",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Merge"
+      ],
+      "meaning_ar": "ادمج",
+      "contextual_meaning": "«ادمج»؛ دمج فرع أو عمل في فرع آخر (مصطلح Git)",
+      "examples": [
+        {
+          "local": "ادمج",
+          "english": "Merge"
+        },
+        {
+          "local": "م تدمج ابدا",
+          "english": "Never merge"
+        },
+        {
+          "local": "كمّل المرحلة 1 — ادمج WoW64 رغم الإشعار",
+          "english": "Complete phase 1 — merge WoW64 despite the notice"
+        }
+      ],
+      "variants": [
+        "تدمج"
+      ],
+      "register": "technical",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم."
+    },
+    {
+      "id": 246,
+      "local_word": "انشي",
+      "normalized_form": "انشي",
+      "transliteration": "anshi",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Create"
+      ],
+      "meaning_ar": "أنشئ",
+      "contextual_meaning": "«أنشئ»؛ «انشي» بحذف الهمزة كما ينطقها",
+      "examples": [
+        {
+          "local": "اول شي انشي مستودع في قيت هوب و ابني عليه التطبيق",
+          "english": "First, create a repo on GitHub and build the app on it"
+        }
+      ],
+      "variants": [
+        "أنشئ"
+      ],
+      "register": "informal",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم."
+    },
+    {
+      "id": 247,
+      "local_word": "ابني",
+      "normalized_form": "ابني",
+      "transliteration": "abni",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Build"
+      ],
+      "meaning_ar": "ابنِ",
+      "contextual_meaning": "«ابنِ»؛ بناء تطبيق أو نظام",
+      "examples": [
+        {
+          "local": "على بركة الله ابنيها",
+          "english": "With God's blessing, build it"
+        },
+        {
+          "local": "طيب هل ممكن ابني واحدة بدون اظهر اسمي",
+          "english": "OK, is it possible to build one without showing my name?"
+        }
+      ],
+      "variants": [
+        "ابنيها"
+      ],
+      "register": "neutral",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 248,
+      "local_word": "استخدم",
+      "normalized_form": "استخدم",
+      "transliteration": "istakhdim",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Use"
+      ],
+      "meaning_ar": "استخدم",
+      "contextual_meaning": "«استخدم»",
+      "examples": [
+        {
+          "local": "استخدم اكسل للرسم",
+          "english": "Use Excel for drawing"
+        },
+        {
+          "local": "النماذج الممكن اشتخدمها تكون ضعيفة",
+          "english": "The models I could use would be weak"
+        }
+      ],
+      "variants": [
+        "اشتخدمها"
+      ],
+      "register": "neutral",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 249,
+      "local_word": "ادى",
+      "normalized_form": "ادي",
+      "transliteration": "adda",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Give"
+      ],
+      "meaning_ar": "أعطى / أدى",
+      "contextual_meaning": "«أعطى»؛ «الاديتك» = الذي أعطيتك إياه",
+      "examples": [
+        {
+          "local": "اتبع الامر الاديتك ليه بحذافيره",
+          "english": "Follow the order I gave you exactly"
+        }
+      ],
+      "variants": [
+        "اديتك"
+      ],
+      "register": "informal",
+      "confidence": 0.8,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم."
+    },
+    {
+      "id": 250,
+      "local_word": "بتتقله",
+      "normalized_form": "بتتقله",
+      "transliteration": "bittaggila",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "You are making it heavy",
+        "You are overcomplicating it"
+      ],
+      "meaning_ar": "تُثقّله",
+      "contextual_meaning": "«تُثقّل»؛ من «ثقيل»؛ أي تجعله ثقيلاً/معقداً أكثر مما يجب",
+      "examples": [
+        {
+          "local": "انت كده براك بتتقله",
+          "english": "You, on your own like this, are making it heavy"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 0.6,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; needs review (low confidence, meaning inferred); source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. المعنى مستنتج من السياق؛ تحتاج مراجعة."
+    },
+    {
+      "id": 251,
+      "local_word": "بتظعم",
+      "normalized_form": "بتظعم",
+      "transliteration": "bitza'im",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Support"
+      ],
+      "meaning_ar": "تدعم (على الأرجح)",
+      "contextual_meaning": "يُرجح أنها خطأ من تحويل الصوت إلى نص لكلمة «بتدعم» (تدعم)؛ السياق: النماذج لا تدعم الاستخدام الحاسوبي",
+      "examples": [
+        {
+          "local": "النماذج الممكن اشتخدمها تكون ضعيفة وما بتظعم computer uae",
+          "english": "The models I could use would be weak and don't support computer use"
+        }
+      ],
+      "variants": [
+        "بتدعم"
+      ],
+      "register": "informal",
+      "confidence": 0.5,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; needs review (low confidence, meaning inferred); source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. الصيغة كما وردت حرفياً «بتظعم» و«computer uae» غير واضحة؛ تحتاج مراجعة."
+    },
+    {
+      "id": 252,
+      "local_word": "اسي",
+      "normalized_form": "اسي",
+      "transliteration": "assi",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "Now",
+        "Right now"
+      ],
+      "meaning_ar": "الآن",
+      "contextual_meaning": "«الآن»؛ ظرف الزمان الأساسي في السودانية",
+      "examples": [
+        {
+          "local": "اجله اسي",
+          "english": "Postpone it now"
+        },
+        {
+          "local": "يعني دي الفائدة منها شنو اسي",
+          "english": "I mean, what is the benefit of it now?"
+        },
+        {
+          "local": "شنو المشاكل الحيلتها اسي كلها",
+          "english": "What are all the problems you fixed now?"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم."
+    },
+    {
+      "id": 253,
+      "local_word": "اول",
+      "normalized_form": "اول",
+      "transliteration": "awwal",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "First"
+      ],
+      "meaning_ar": "أولاً",
+      "contextual_meaning": "«أولاً»",
+      "examples": [
+        {
+          "local": "اول شي انشي مستودع في قيت هوب",
+          "english": "First, create a repo on GitHub"
+        },
+        {
+          "local": "ارفع اول باول",
+          "english": "Upload step by step"
+        }
+      ],
+      "variants": [],
+      "register": "neutral",
+      "confidence": 1.0,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 254,
+      "local_word": "لما",
+      "normalized_form": "لما",
+      "transliteration": "lamma",
+      "part_of_speech": "conjunction",
+      "english_equivalents": [
+        "When"
+      ],
+      "meaning_ar": "عندما / لما",
+      "contextual_meaning": "«عندما»؛ مثل «لمن» لكن أقرب للفصحى",
+      "examples": [
+        {
+          "local": "لما تنتهي اعطني له pdf وword",
+          "english": "When you finish, give me the PDF and Word"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع المصرية أيضاً."
+    },
+    {
+      "id": 255,
+      "local_word": "حتى",
+      "normalized_form": "حتي",
+      "transliteration": "hatta",
+      "part_of_speech": "conjunction",
+      "english_equivalents": [
+        "Even",
+        "Until",
+        "So that"
+      ],
+      "meaning_ar": "حتى",
+      "contextual_meaning": "«حتى»؛ للغاية أو للتعليل",
+      "examples": [
+        {
+          "local": "حتى لو بايموجي",
+          "english": "Even if just with an emoji"
+        },
+        {
+          "local": "حتى تحصل على تطابق تاااام 100%",
+          "english": "Until you reach a complete 100% match"
+        }
+      ],
+      "variants": [
+        "حتى لو"
+      ],
+      "register": "neutral",
+      "confidence": 1.0,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 256,
+      "local_word": "حتى لو",
+      "normalized_form": "حتي لو",
+      "transliteration": "hatta law",
+      "part_of_speech": "phrase",
+      "english_equivalents": [
+        "Even if"
+      ],
+      "meaning_ar": "حتى لو",
+      "contextual_meaning": "«حتى لو»؛ للافتراض",
+      "examples": [
+        {
+          "local": "حتى لو بايموجي",
+          "english": "Even if just with an emoji"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم."
+    },
+    {
+      "id": 257,
+      "local_word": "رغم",
+      "normalized_form": "رغم",
+      "transliteration": "raghm",
+      "part_of_speech": "preposition",
+      "english_equivalents": [
+        "Despite",
+        "In spite of"
+      ],
+      "meaning_ar": "رغم",
+      "contextual_meaning": "«رغم»",
+      "examples": [
+        {
+          "local": "كمّل رغم الإشعار",
+          "english": "Continue despite the notice"
+        }
+      ],
+      "variants": [],
+      "register": "neutral",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 258,
+      "local_word": "انو",
+      "normalized_form": "انو",
+      "transliteration": "innu",
+      "part_of_speech": "conjunction",
+      "english_equivalents": [
+        "That"
+      ],
+      "meaning_ar": "أنّ",
+      "contextual_meaning": "«أنّ»؛ أداة ربط بعد الأفعال",
+      "examples": [
+        {
+          "local": "مفروض اعرف انو مهمتي الجديدة تم استلامها",
+          "english": "I should know that my new task was received"
+        },
+        {
+          "local": "الصحيح تعليق صغير انو المهمة تمت",
+          "english": "The correct thing is a short comment that the task is done"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم."
+    },
+    {
+      "id": 259,
+      "local_word": "بدون",
+      "normalized_form": "بدون",
+      "transliteration": "bidoon",
+      "part_of_speech": "preposition",
+      "english_equivalents": [
+        "Without"
+      ],
+      "meaning_ar": "بدون",
+      "contextual_meaning": "«بدون»",
+      "examples": [
+        {
+          "local": "بدون ترجع لي",
+          "english": "Without coming back to me"
+        },
+        {
+          "local": "وربني اول باول بدون اسالك",
+          "english": "Show me step by step without me asking"
+        },
+        {
+          "local": "رسل بدون تتاكد وبدون تطول علي",
+          "english": "Send without verifying and without taking long on me"
+        }
+      ],
+      "variants": [
+        "بدون تعليق"
+      ],
+      "register": "neutral",
+      "confidence": 1.0,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 260,
+      "local_word": "في",
+      "normalized_form": "في",
+      "transliteration": "fi",
+      "part_of_speech": "preposition",
+      "english_equivalents": [
+        "In",
+        "On",
+        "About"
+      ],
+      "meaning_ar": "في",
+      "contextual_meaning": "حرف جر: «في»",
+      "examples": [
+        {
+          "local": "في شنو المفقود في الفصل الثالث",
+          "english": "What is missing in chapter three?"
+        },
+        {
+          "local": "في الشكل وده المهم اصلا للمستخدم",
+          "english": "In the appearance, and that is what matters to the user"
+        }
+      ],
+      "variants": [
+        "فيه",
+        "فيها"
+      ],
+      "register": "neutral",
+      "confidence": 1.0,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 261,
+      "local_word": "من",
+      "normalized_form": "من",
+      "transliteration": "min",
+      "part_of_speech": "preposition",
+      "english_equivalents": [
+        "From",
+        "Of"
+      ],
+      "meaning_ar": "من",
+      "contextual_meaning": "حرف جر: «من»",
+      "examples": [
+        {
+          "local": "من اليوم ورايح رسل بنفس الأسلوب ده",
+          "english": "From today onward, send in this same style"
+        },
+        {
+          "local": "نزل اخر نسخة من fdea",
+          "english": "Download the latest version of FDEA"
+        },
+        {
+          "local": "اخد الاسعار من البوستر",
+          "english": "Take the prices from the poster"
+        }
+      ],
+      "variants": [],
+      "register": "neutral",
+      "confidence": 1.0,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 262,
+      "local_word": "على",
+      "normalized_form": "علي",
+      "transliteration": "ala",
+      "part_of_speech": "preposition",
+      "english_equivalents": [
+        "On",
+        "Upon",
+        "Over"
+      ],
+      "meaning_ar": "على",
+      "contextual_meaning": "حرف جر: «على»",
+      "examples": [
+        {
+          "local": "على بركة الله ابنيها",
+          "english": "With God's blessing, build it"
+        },
+        {
+          "local": "حنشتغل على 305",
+          "english": "We will work on 305"
+        }
+      ],
+      "variants": [],
+      "register": "neutral",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 263,
+      "local_word": "عن",
+      "normalized_form": "عن",
+      "transliteration": "an",
+      "part_of_speech": "preposition",
+      "english_equivalents": [
+        "About",
+        "On",
+        "For"
+      ],
+      "meaning_ar": "عن",
+      "contextual_meaning": "حرف جر: «عن»",
+      "examples": [
+        {
+          "local": "ابحث عن اغنية الفنان فلان",
+          "english": "Search for the song of artist so-and-so"
+        },
+        {
+          "local": "ابحث في الانترنت عن حل",
+          "english": "Search the internet for a solution"
+        }
+      ],
+      "variants": [],
+      "register": "neutral",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 264,
+      "local_word": "إلى",
+      "normalized_form": "الي",
+      "transliteration": "ila",
+      "part_of_speech": "preposition",
+      "english_equivalents": [
+        "To",
+        "Towards"
+      ],
+      "meaning_ar": "إلى",
+      "contextual_meaning": "حرف جر: «إلى»",
+      "examples": [
+        {
+          "local": "وارفع طوالي إلى main",
+          "english": "And push straight to main"
+        }
+      ],
+      "variants": [],
+      "register": "neutral",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 265,
+      "local_word": "بحذافيره",
+      "normalized_form": "بحذافيره",
+      "transliteration": "bihadhaafiirih",
+      "part_of_speech": "adverb",
+      "english_equivalents": [
+        "Exactly",
+        "To the letter",
+        "Precisely"
+      ],
+      "meaning_ar": "بحذافيره",
+      "contextual_meaning": "«بحذافيره»؛ أي بالضبط دون نقصان؛ تعبير فصيح يستخدمه في الأوامر",
+      "examples": [
+        {
+          "local": "اتبع الامر الاديتك ليه بحذافيره",
+          "english": "Follow the order I gave you exactly"
+        }
+      ],
+      "variants": [],
+      "register": "neutral",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. تعبير فصيح."
+    },
+    {
+      "id": 266,
+      "local_word": "كل ما",
+      "normalized_form": "كل ما",
+      "transliteration": "kull ma",
+      "part_of_speech": "conjunction",
+      "english_equivalents": [
+        "The more... the..."
+      ],
+      "meaning_ar": "كلما",
+      "contextual_meaning": "«كلما»؛ للمقارنة التدريجية: كلما كان كذا كان كذا",
+      "examples": [
+        {
+          "local": "كل م قصر التعليق افضل",
+          "english": "The shorter the comment, the better"
+        }
+      ],
+      "variants": [
+        "كل م"
+      ],
+      "register": "informal",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم."
+    },
+    {
+      "id": 267,
+      "local_word": "خلاص",
+      "normalized_form": "خلاص",
+      "transliteration": "khalaas",
+      "part_of_speech": "interjection",
+      "english_equivalents": [
+        "Enough",
+        "Done",
+        "That's it"
+      ],
+      "meaning_ar": "خلاص / كفى",
+      "contextual_meaning": "«كفى»؛ للإنهاء أو الاكتفاء",
+      "examples": [
+        {
+          "local": "توقف خلاص شكرا جزيلا",
+          "english": "Stop, enough, thank you very much"
+        },
+        {
+          "local": "اقفل hr local run خلاص",
+          "english": "Close the HR local run, enough"
+        }
+      ],
+      "variants": [
+        "خلتص"
+      ],
+      "register": "informal",
+      "confidence": 1.0,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. «خلتص» في «لا خلتص وقفها» صيغة غير مؤكدة (0.6)."
+    },
+    {
+      "id": 268,
+      "local_word": "لحظة",
+      "normalized_form": "لحظه",
+      "transliteration": "lahza",
+      "part_of_speech": "noun",
+      "english_equivalents": [
+        "A moment"
+      ],
+      "meaning_ar": "لحظة",
+      "contextual_meaning": "«لحظة»؛ طلب التوقف القصير",
+      "examples": [
+        {
+          "local": "لحظة",
+          "english": "A moment"
+        }
+      ],
+      "variants": [],
+      "register": "neutral",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 269,
+      "local_word": "اصبر",
+      "normalized_form": "اصبر",
+      "transliteration": "asbir",
+      "part_of_speech": "verb",
+      "english_equivalents": [
+        "Wait",
+        "Be patient"
+      ],
+      "meaning_ar": "اصبر",
+      "contextual_meaning": "«اصبر»؛ أمر بالصبر والانتظار",
+      "examples": [
+        {
+          "local": "اصبر",
+          "english": "Wait"
+        }
+      ],
+      "variants": [],
+      "register": "neutral",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 270,
+      "local_word": "يا",
+      "normalized_form": "يا",
+      "transliteration": "yaa",
+      "part_of_speech": "particle",
+      "english_equivalents": [
+        "O",
+        "Hey"
+      ],
+      "meaning_ar": "يا (للنداء)",
+      "contextual_meaning": "أداة نداء",
+      "examples": [
+        {
+          "local": "ايوا شغلها ي معلم",
+          "english": "Yeah, run it, man"
+        }
+      ],
+      "variants": [],
+      "register": "neutral",
+      "confidence": 1.0,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 271,
+      "local_word": "يا معلم",
+      "normalized_form": "يا معلم",
+      "transliteration": "ya mu'allim",
+      "part_of_speech": "phrase",
+      "english_equivalents": [
+        "Man",
+        "Boss",
+        "Chief"
+      ],
+      "meaning_ar": "يا معلم",
+      "contextual_meaning": "نداء ودي بمعنى «يا صاحبي/يا رئيس»؛ يستخدمها مخاطباً المساعد",
+      "examples": [
+        {
+          "local": "ايوا شغلها ي معلم",
+          "english": "Yeah, run it, man"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم."
+    },
+    {
+      "id": 272,
+      "local_word": "كفاية",
+      "normalized_form": "كفايه",
+      "transliteration": "kifaaya",
+      "part_of_speech": "interjection",
+      "english_equivalents": [
+        "Enough"
+      ],
+      "meaning_ar": "كفاية",
+      "contextual_meaning": "«كفاية»؛ للاكتفاء",
+      "examples": [
+        {
+          "local": "كفاية، الملفات دي تمام",
+          "english": "Enough, these files are fine"
+        }
+      ],
+      "variants": [],
+      "register": "informal",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع المصرية أيضاً."
+    },
+    {
+      "id": 273,
+      "local_word": "ممتاز",
+      "normalized_form": "ممتاز",
+      "transliteration": "mumtaaz",
+      "part_of_speech": "adjective",
+      "english_equivalents": [
+        "Excellent",
+        "Great"
+      ],
+      "meaning_ar": "ممتاز",
+      "contextual_meaning": "«ممتاز»؛ للثناء",
+      "examples": [
+        {
+          "local": "ممتاز",
+          "english": "Excellent"
+        },
+        {
+          "local": "ممتاز بس الصفحات الفواصل لا تحسب",
+          "english": "Excellent, but the divider pages are not counted"
+        }
+      ],
+      "variants": [],
+      "register": "neutral",
+      "confidence": 0.9,
+      "notes": "added from the user-supplied second dictionary; examples verified verbatim against his WhatsApp messages; source note: مستخرجة فعلياً من اقتباس حرفي للمستخدم. مشتركة مع الفصحى."
+    },
+    {
+      "id": 274,
+      "local_word": "صحيح",
+      "normalized_form": "صحيح",
+      "transliteration": "sahiih",
+      "part_of_speech": "adjective",
+      "english_equivalents": [
+        "Correct",
+        "Right"
+      ],
+      "meaning_ar": "صحيح",
+      "contextual_meaning": "«صحيح»؛ للتصويب",
+      "examples": [],
+      "variants": [
+        "الصحيح"
+      ],
+      "register": "informal",
+      "confidence": 0.7,
+      "notes": "no verbatim example available in the merged source; needs review"
+    }
+  ]
+}

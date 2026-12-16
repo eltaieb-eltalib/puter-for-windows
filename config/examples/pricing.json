@@ -1,0 +1,1 @@
+{"_comment":"Optional per-model prices in USD per 1M tokens, read from <workspace>/config/pricing.json. Only add prices you have confirmed from the provider — models without a confirmed price report cost as 'unknown' instead of guessing. Copy this file to <workspace>/config/pricing.json and fill in your models.","example-model":{"cached":0.5,"input":1.0,"output":3.0}}

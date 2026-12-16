@@ -1,0 +1,11 @@
+{
+  "name": "hello-world",
+  "version": "1.0.0",
+  "description": "Example plugin: greets the user in their language, and shows how a plugin is built (one skill + one tool + one command). Asks for no permissions.",
+  "permissions": [],
+  "skill": true,
+  "tools": true,
+  "commands": [
+    { "name": "hello", "description": "Greet the user", "tool": "greet" }
+  ]
+}

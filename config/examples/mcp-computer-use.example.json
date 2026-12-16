@@ -1,0 +1,15 @@
+{
+  "_comment": "Copy the parts you want into config/settings.json. Pin an exact version you have reviewed instead of latest. Both servers are separate programs you install yourself.",
+  "mcpServers": {
+    "browser": {
+      "command": "npx",
+      "args": ["@playwright/mcp@<VERSION-YOU-REVIEWED>", "--isolated"],
+      "policy": "playwright"
+    },
+    "windows": {
+      "command": "uvx",
+      "args": ["windows-mcp@<VERSION-YOU-REVIEWED>", "serve"],
+      "policy": { "preset": "windows-mcp" }
+    }
+  }
+}
